@@ -24,7 +24,7 @@ So moving blocks around would not have sold more. Answering two questions might.
 
 ## Start
 
-You need Node.js 20 or newer, and Chrome, Edge or Chromium.
+You need Node.js 20 or newer, and Chrome, Edge or Chromium. Checked on Linux so far; macOS should work the same, on Windows use WSL.
 
 ```bash
 npm install -g github:suenot/fauxcrowd
@@ -93,7 +93,7 @@ A visit is one agent looking at 5 to 20 screenshots. In the example a visit took
 - [TireKicker](https://github.com/greentechgear/tirekicker), [Croud](https://github.com/jontkaufman/croud), [GhostUser](https://github.com/savkevip/ghostuser) and [Audience](https://github.com/ddvika/audience-testing-skill) send personas to one site and list what is broken or unclear.
 - Research: [AgentA/B](https://arxiv.org/abs/2504.09723), [SimAB](https://arxiv.org/abs/2603.01024), [SimGym](https://arxiv.org/abs/2602.01443).
 
-Fauxcrowd is for a narrower question: **which version makes people pay, subscribe or write, and is the difference real?** It runs on the coding agent you already have, with no API key, and it is safe to point at a live site, because nothing that a visitor sends gets out.
+Fauxcrowd is for a narrower question: **which version makes people pay, subscribe or write, and is the difference real?** It runs on the coding agent you already have, with no API key, and it is safe to point at a live site, because visitors only read from it: nothing they send gets out.
 
 ## Files
 
@@ -103,4 +103,4 @@ Bugs and results are welcome in the issues, above all runs of past A/B tests wit
 
 ## Licence
 
-[MIT](LICENSE). The fox is ours too, draw with it as you like.
+[MIT](LICENSE), the fox included.
