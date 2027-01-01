@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "fauxcrowd",
+  "version": "0.2.0",
+  "description": "A/B test websites with a crowd of AI visitors: each one sees a single variant, decides whether to take your target action, and the variants are compared against chance",
+  "author": { "name": "Eugen Soloviov", "url": "https://github.com/suenot" },
+  "homepage": "https://github.com/suenot/fauxcrowd",
+  "repository": "https://github.com/suenot/fauxcrowd",
+  "license": "MIT",
+  "keywords": ["ab-testing", "ai-agents", "synthetic-users", "conversion", "landing-page"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Fauxcrowd",
+        "shortDescription": "A/B test a website on AI visitors",
+        "longDescription": "Give it two versions of a site and one action that matters. Your own agents play the visitors, each sees one version in a real browser and decides. Then a script counts who would act, where people got lost, and whether the difference is more than chance.",
+        "developerName": "Eugen Soloviov",
+        "category": "Productivity",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://github.com/suenot/fauxcrowd",
+        "defaultPrompt": [
+          "Test ./site-old against ./site-new: where do more people leave a request?",
+          "Send a few AI visitors to my landing page. What stops them?"
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

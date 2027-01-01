@@ -1,15 +1,15 @@
 {
   "name": "fauxcrowd",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "A/B test websites with a crowd of AI visitors: each one sees a single variant, decides whether to take your target action, and the variants are compared against chance.",
   "type": "module",
   "license": "MIT",
   "author": "Eugen Soloviov",
   "repository": { "type": "git", "url": "git+https://github.com/suenot/fauxcrowd.git" },
-  "keywords": ["ab-testing", "ai-agents", "synthetic-users", "personas", "conversion", "landing-page", "playwright", "claude-code", "skills"],
+  "keywords": ["ab-testing", "ai-agents", "synthetic-users", "personas", "conversion", "landing-page", "playwright", "claude-code", "codex", "mcp", "skills"],
   "engines": { "node": ">=20" },
   "bin": { "fauxcrowd": "cli/fauxcrowd", "visit": "cli/visit" },
-  "files": ["cli", "src", "skills", "agents", "examples", "docs", "assets", ".claude-plugin", "CHANGELOG.md"],
+  "files": ["cli", "src", "skills", "agents", "examples", "docs", "assets", "plugin.json", "mcp.json", ".claude-plugin", ".agents", "CHANGELOG.md"],
   "scripts": { "test": "node --test --test-concurrency=2 \"test/*.test.mjs\"" },
   "dependencies": { "playwright-core": "^1.60.0" }
 }

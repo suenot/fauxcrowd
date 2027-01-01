@@ -5,11 +5,7 @@ description: Read the report of a website test with AI visitors and say honestly
 
 # Read the results
 
-```bash
-fauxcrowd report <run>
-```
-
-The numbers in `report.md` are counted by the tool. Do not count anything by hand or from memory: if you need a number that is not there, take it from `results.json` with a script.
+The tool `report` of this plugin writes `report.md` and `results.json` into the run. Its numbers are counted by a script. Do not count anything by hand or from memory: if you need a number that is not there, take it from `results.json` with a script.
 
 ## 1. Start with the verdict, whatever it is
 
@@ -36,7 +32,7 @@ Read all the answers. Write down the themes you see and the tabs that belong to 
 { "No word on refunds": ["k101", "b455"], "Price only at the end": ["w365"] }
 ```
 
-Use a tab only if the visitor really said it. Run `report` again: it adds how many visits and how many different visitors stand behind every theme. Eight remarks by one visitor with repeats are one person.
+Use a tab only if the visitor really said it. Call `report` again: it adds how many visits and how many different visitors stand behind every theme. Eight remarks by one visitor with repeats are one person.
 
 ## 4. Say it
 

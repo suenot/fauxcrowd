@@ -1,0 +1,12 @@
+{
+  "name": "fauxcrowd",
+  "interface": { "displayName": "Fauxcrowd" },
+  "plugins": [
+    {
+      "name": "fauxcrowd",
+      "source": { "source": "url", "url": "https://github.com/suenot/fauxcrowd.git", "ref": "main" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

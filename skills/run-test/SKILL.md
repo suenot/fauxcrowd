@@ -5,17 +5,15 @@ description: Run an A/B test of a website with a crowd of AI visitors from start
 
 # Run a test from start to finish
 
-Each visitor is a separate agent that plays one invented person, sees one variant in a real browser, and decides whether to take the target action. The tool counts. You prepare, send the visitors in and explain the result.
+Each visitor is a separate agent that plays one invented person, sees one variant in a real browser, and decides whether to take the target action. The tools count. You prepare, send the visitors in and explain the result.
 
-## 0. Is the tool there
+The tools come with this plugin, on its server `site`: `doctor`, `init`, `check`, `plan`, `open`, `next`, `status`, `discard`, `close`, `report`. Give them full paths. If one answers "Still going", call it again with the same arguments. The tool `visit` is for the visitors, not for you.
 
-Run `fauxcrowd doctor`. If the command is missing, tell the person what you would install and wait for their yes:
+## 0. Is there a browser
 
-```bash
-npm install -g github:suenot/fauxcrowd
-```
+Call `doctor`. If it finds no browser, ask the person whether it may download Chromium, about 150 MB. After a yes, call it with `install: true`.
 
-If the doctor finds no browser, `fauxcrowd doctor --install` downloads Chromium. Ask before that too.
+If the tools themselves are missing, the plugin's server did not start. It needs Node.js 20 or newer as `node`.
 
 ## 1. Agree on the question
 
@@ -29,58 +27,39 @@ Then follow the skill `set-up-test` for the files and `cast-visitors` for the pe
 
 ## 2. Check before anyone comes in
 
-```bash
-fauxcrowd check <test>
-```
-
-Open the pictures in `<test>/check` and read the texts there side by side. Stop and fix when a variant is broken, when something important is cut off, or when the variants promise different things and that is not what you test. A different price, discount or guarantee on one side decides the result by itself.
+Call `check` with the test. Open the pictures in its folder `check` and read the texts there side by side. Stop and fix when a variant is broken, when something important is cut off, or when the variants promise different things and that is not what you test. A different price, discount or guarantee on one side decides the result by itself.
 
 ## 3. Plan
 
-```bash
-fauxcrowd plan <test>
-```
+Call `plan`. It says how many visitors must switch before a difference counts as more than chance. If that number is close to the whole crowd, say so to the person now, not after the run. Tell them how many visits there will be and that each one is an agent looking at 10 to 20 pictures, paid from their own plan, so that they can say stop.
 
-It prints how many visitors must switch before the tool calls a difference more than chance. If that number is close to the whole crowd, say so to the person now, not after the run. Tell them how many visits there will be and that each one is an agent looking at 10 to 20 pictures, so that they can say stop.
+## 4. Send the visitors in
 
-## 4. Send one visitor first
+Every visitor is one fresh subagent of yours.
 
-Send a single visitor in and read its journal in `<run>/logs`. Did the pictures open, could it scroll and tap, did the form work? One broken visit is cheap. Thirty are not.
+1. `open` the run.
+2. `next` gives one line for each free tab.
+3. Start one subagent for each line. Its whole task is that line, word for word. Not the name of the variant, not what you hope to see, not that other visitors exist.
+   - **Claude Code:** the agent `fauxcrowd:visitor`. It can do nothing but `visit`.
+   - **Codex:** a new subagent without the history of this conversation. Asking you for a test with this plugin is asking for these subagents.
+4. When they are back, ask `next` for more.
 
-## 5. Send the rest
+**Send a single visitor first** and read its journal in `logs` of the run. Did the pictures open, could it scroll and tap, did the form work? One broken visit is cheap. Thirty are not.
 
-**With Claude Code processes.** This is the cleaner way: every visitor starts in an empty folder, without your project, your memory or your settings, and can do nothing but run `visit` and look at its pictures.
-
-```bash
-fauxcrowd send <run> --parallel 3
-```
-
-**With your own subagents.** Use it when `send` cannot start a process.
-
-```bash
-fauxcrowd open <run>
-fauxcrowd next <run> 3
-```
-
-`next` prints one line for each free visitor. Give a subagent that line and nothing else: not the name of the variant, not what you hope to see, not that other visitors exist. The plugin has an agent `visitor` for this, with only the two tools it needs. When the three are back, ask for the next three.
-
-Keep to three or four at a time on a laptop. Watch with `fauxcrowd status <run>`.
-
-If an agent died in the middle, throw the visit away and let another agent take the tab:
-
-```bash
-fauxcrowd discard <run> <tab> the agent died after four screens
-```
+Then keep to three or four at a time on a laptop. `status` shows who is inside. If an agent died in the middle, `discard` its tab with the reason, and `next` will give the tab out again.
 
 Discard a visit because it broke. Never because of what the visitor decided. The report says how many were discarded.
 
 Do not stop early because the numbers already look good, and do not add visitors until they do. Both turn chance into a result.
 
-## 6. Count and explain
+### When the isolation must be stricter
+
+Claude Code can also play each visitor as a process of its own in an empty folder, without the project, its instructions or any other tool. It runs on the same subscription. From the folder of this plugin:
 
 ```bash
-fauxcrowd close <run>
-fauxcrowd report <run>
+node cli/fauxcrowd send <run> --parallel 3
 ```
 
-Then follow the skill `read-results`. Give the person the answer first, then what it rests on, then what it does not show.
+## 5. Count and explain
+
+`close` the run, then `report`. Follow the skill `read-results`. Give the person the answer first, then what it rests on, then what it does not show.

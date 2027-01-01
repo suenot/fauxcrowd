@@ -5,11 +5,7 @@ description: Prepare the files of a website test with AI visitors - variants, ta
 
 # Set up a test
 
-```bash
-fauxcrowd init <folder>
-```
-
-makes `test.json` and `visitors.json`. Every field is described in `docs/config.md` of the tool. This is what matters most.
+The tool `init` of this plugin puts `test.json` and `visitors.json` into the folder you name. Its answer says where the description of every field is, `docs/config.md`. This is what matters most.
 
 ## The variants
 
@@ -34,7 +30,7 @@ Nothing is ever sent. In `"replies"` write what your server would answer, so tha
 
 ## Loading
 
-Scripts, pictures and fonts from other hosts are cut off, apart from Google Fonts. `fauxcrowd check` lists them. Add to `"allow"` only what the page needs to look right. Leave analytics, chats and ad pixels out.
+Scripts, pictures and fonts from other hosts are cut off, apart from Google Fonts. The tool `check` lists them. Add to `"allow"` only what the page needs to look right. Leave analytics, chats and ad pixels out.
 
 If a page waits for 3D or data, put a condition into `"ready"`, like `"document.body.classList.contains('ready')"`. For heavy 3D on a machine without a graphics card set `"motion": "stepped"`.
 
@@ -44,4 +40,4 @@ If a page waits for 3D or data, put a condition into `"ready"`, like `"document.
 - Keep prices, offers and guarantees equal unless they are the question.
 - Change one thing per variant when you can. If two things change, you will not know which one worked.
 
-Finish with `fauxcrowd check <folder>`, and look at the pictures yourself.
+Finish with the tool `check`, and look at the pictures yourself.

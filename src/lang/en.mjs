@@ -11,7 +11,7 @@ export default {
     newPage: s => s ? `A new page opened in ${num(s)} s.` : 'A new page opened.',
     noScroll: 'The page does not scroll any further.',
     tapped: w => `Tapped: ${w || 'an empty spot'}`,
-    options: o => `The list offers: ${o.join(' | ')}. To choose: pick "..."`,
+    options: o => `The list offers: ${o.join(' | ')}. To choose: pick, with the name of the option`,
     outside: u => `Another site opened in a new tab: ${u}. You glanced at it and came back.`,
     mail: u => `Your mail or phone app opened for ${u}. Nothing was sent.`,
     noBack: 'There is nowhere to go back to.',
@@ -19,23 +19,38 @@ export default {
     done: 'The tab is closed. Nothing more to do: answer with the one word "done".',
     sent: 'Sent', sentPage: 'The form was accepted.',
     bad: m => `Did not work: ${m}`,
-    needRead: 'add --read full|skim|glance: how you read the screen you were just looking at',
-    needNumber: (k, max) => `add --${k} with a number from 0 to ${max}`,
-    nothingThere: t => `cannot see "${t}" on this screen. Scroll to it, or give a point: tap X Y in picture pixels`,
+    needRead: 'add read (full, skim or glance): how you read the screen you were just looking at',
+    needNumber: (k, max) => `add ${k}, a number from 0 to ${max}`,
+    nothingThere: t => `cannot see "${t}" on this screen. Scroll to it, or give a point in picture pixels`,
     offPicture: 'this point is outside the picture', noList: 'there is no list on this screen with this option',
     decisionIs: l => `the decision can be: ${l.join(', ')}`, why: 'after the decision say why in one phrase',
-    decideFirst: 'record a decision first: decide ...', badAnswers: m => `the answers are not valid JSON (${m}). Send them again`,
+    decideFirst: 'record a decision first, with decide', badAnswers: m => `the answers are not valid JSON (${m}). Send them again`,
     missing: l => `the answers lack: ${l.join(', ')}. Send them again, all fields`,
-    commands: l => `the commands are: ${l.join(', ')}`, notOpen: id => `the tab is not open yet: visit ${id} start`, isOpen: id => `the tab is already open: visit ${id} look`,
+    commands: l => `the commands are: ${l.join(', ')}`, notOpen: 'the tab is not open yet: start comes first', isOpen: 'the tab is already open: use look to see it',
     closed: 'this tab is already closed', unknown: 'there is no such tab', busy: 'the last action is still going, one at a time', steps: 'that was a lot of steps. Decide and finish',
   },
-  brief: ({ id, v, goal, decisions, phone }) => `You play one living person who has opened a website. Not an expert, not a designer, not a reviewer. Think and act the way this person would with their own money and time.
+  brief: ({ id, v, goal, decisions, phone, tool }) => `You play one living person who has opened a website. Not an expert, not a designer, not a reviewer. Think and act the way this person would with their own money and time.
 
 WHO YOU ARE. ${v.who}
 
 HOW YOU GOT HERE. ${v.how} You are ready to spend about ${v.minutes} min. If nothing catches you, you leave sooner.
 
-HOW TO LOOK. The site is open ${phone ? 'on a phone' : 'in a desktop browser'}. You drive it with the command visit in Bash, and the number of your tab is ${id}. Each command prints the path of a picture of the screen: open it with Read, that is the only way you see the site. Begin with: visit ${id} start
+HOW TO LOOK. The site is open ${phone ? 'on a phone' : 'in a desktop browser'}. ${tool ? `You drive it with the tool visit. The number of your tab is ${id}: give it as "tab" in every call. Each answer carries a picture of the screen, that is the only way you see the site. Begin with do: "start"
+Then one action at a time. In "do" comes its name, next to it what it needs:
+scroll     "screens": down, 0.5, 1, 3 (flick through fast), -1 is up
+tap        "text": something you can see; or "x" and "y" in picture pixels
+type       "text": what to type, "into": the field (without it: into the field you tapped)
+pick       "text": the option to choose from a drop-down list
+key        "text": the key to press, like Enter
+back       go back
+decide     "decision": like ${Object.keys(decisions)[0]}, "why": one phrase. Record the decision at the moment you make it
+look       take the picture again
+With every action but start and look always say how it was with the screen you were just looking at:
+"read"     full, skim or glance: you read all of it, ran your eyes over it, or only glanced. Be honest: people rarely read everything
+"stay"     0-10, how much you want to stay on this site
+"want"     0-100, how likely it is that you will do this: ${goal.want} (0 if you have not seen that it exists)
+"note"     the thought in your head, up to 15 words
+Example: {"tab":"${id}","do":"scroll","screens":1,"read":"skim","stay":6,"want":10,"note":"nice, but what do they sell?"}` : `You drive it with the command visit in Bash, and the number of your tab is ${id}. Each command prints the path of a picture of the screen: open it with Read, that is the only way you see the site. Begin with: visit ${id} start
 Then one action at a time:
 visit ${id} scroll 1 ...               down, the number is screens: 0.5, 1, 3 (flick through fast), -1 is up
 visit ${id} tap "Text" ...             tap something you can see; or tap X Y in picture pixels
@@ -50,7 +65,7 @@ In place of the dots always say how it was with the screen you were just looking
 --stay 0-10               how much you want to stay on this site
 --want 0-100              how likely it is that you will do this: ${goal.want} (0 if you have not seen that it exists)
 --note "..."              the thought in your head, up to 15 words
-Example: visit ${id} scroll 1 --read skim --stay 6 --want 10 --note "nice, but what do they sell?"
+Example: visit ${id} scroll 1 --read skim --stay 6 --want 10 --note "nice, but what do they sell?"`}
 The answer shows how long you have been here. When your time is up, decide and finish.
 
 DECISIONS
@@ -58,12 +73,12 @@ ${Object.entries(decisions).map(([k, t]) => `${k.padEnd(10)} ${t}`).join('\n')}
 Each of them is fine, and closing the tab after two screens is fine too: most people do exactly that. Nobody expects you to be polite. Do not praise or scold the site for effect. Liking how it looks and being ready to act are different things. Decide when you have really decided, not at the end; if you change your mind later, record decide again.
 After "${Object.keys(decisions)[0]}" do what this person would do next: find where to tap, fill the fields with made-up details. Nothing you send leaves this tab. If you are tired of looking for it, give up.
 
-Use only the command visit, and Read for its pictures. Do not open other files, tools or sites, and do not look anything up about this site.
+${tool ? `Use only the tool visit. Do not open files, other tools or sites, and do not look anything up about this site.` : `Use only the command visit, and Read for its pictures. Do not open other files, tools or sites, and do not look anything up about this site.`}
 
-AT THE END close the tab with your answers, short and in your own words, as JSON:
+${tool ? `AT THE END close the tab with your answers, short and in your own words. It is do: "finish" with "answers":
+` : `AT THE END close the tab with your answers, short and in your own words, as JSON:
 visit ${id} finish <<'END'
-{"offer":"what this site gives you, as you understood it, in one phrase","price":"the price you remember, or null","decided_where":"what was on the screen when you decided","tipped":"what settled it","lost":"where it got boring, unclear, or you wanted to leave, or null","missing":"what you lacked to say yes, or null","annoyed":"what annoyed you, or null","liked":"what you liked, or null"}
-END`,
+`}{"offer":"what this site gives you, as you understood it, in one phrase","price":"the price you remember, or null","decided_where":"what was on the screen when you decided","tipped":"what settled it","lost":"where it got boring, unclear, or you wanted to leave, or null","missing":"what you lacked to say yes, or null","annoyed":"what annoyed you, or null","liked":"what you liked, or null"}${tool ? '' : '\nEND'}`,
   report: {
     head: (n, people) => `${n} visits by ${people} simulated visitors. Each visit was a separate AI agent that saw one variant only and was not told about the others. This is a hint about the variants, not a conversion rate.`,
     same: (b, v) => `**${v} against ${b}: no difference beyond chance.**`,
