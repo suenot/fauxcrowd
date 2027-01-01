@@ -1,0 +1,6 @@
+{
+  "name": "fauxcrowd",
+  "owner": { "name": "Eugen Soloviov", "url": "https://github.com/suenot" },
+  "description": "A/B test websites with a crowd of AI visitors",
+  "plugins": [{ "name": "fauxcrowd", "source": "./", "description": "Skills and a visitor agent for testing website variants with AI visitors" }]
+}

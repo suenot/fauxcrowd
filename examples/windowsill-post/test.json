@@ -1,0 +1,19 @@
+{
+  "title": "Windowsill Post: does putting the answers first bring more subscribers?",
+  "lang": "en",
+  "address": "https://windowsillpost.example",
+  "goal": {
+    "id": "subscribe",
+    "action": "I take it, monthly or as a present: I agree to the price on the site and fill in the form now",
+    "want": "pay for the seed letters, monthly or as a present",
+    "reached": [{ "submit": "/api/subscribe" }]
+  },
+  "variants": {
+    "story": { "name": "Story first", "dir": "story-first" },
+    "answers": { "name": "Answers first", "dir": "answers-first" }
+  },
+  "baseline": "story",
+  "replies": [{ "method": "POST", "path": "/api/subscribe", "json": { "ok": true } }],
+  "repeats": 1,
+  "parallel": 4
+}

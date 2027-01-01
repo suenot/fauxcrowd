@@ -1,0 +1,10 @@
+{
+  "name": "fauxcrowd",
+  "version": "0.1.0",
+  "description": "A/B test websites with a crowd of AI visitors: each one sees a single variant, decides whether to take your target action, and the variants are compared against chance",
+  "author": { "name": "Eugen Soloviov", "url": "https://github.com/suenot" },
+  "homepage": "https://github.com/suenot/fauxcrowd",
+  "repository": "https://github.com/suenot/fauxcrowd",
+  "license": "MIT",
+  "keywords": ["ab-testing", "ai-agents", "synthetic-users", "conversion", "landing-page"]
+}

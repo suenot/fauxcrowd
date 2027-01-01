@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join | Windowsill Post</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top"><b><a href="/" style="color:inherit;text-decoration:none">Windowsill Post</a></b><nav><a href="/questions">Questions</a><a href="/join">Join</a></nav></header>
+<main>
+<section class="two">
+<div>
+<h1>Join Windowsill Post</h1>
+<p class="lead">£11 a month, postage included. Your first letter leaves within two days.</p>
+<form id="f">
+<label>Name<input name="name" autocomplete="off" required></label>
+<label>Email<input name="email" type="email" autocomplete="off" required></label>
+<label>Postal address<input name="address" autocomplete="off" required></label>
+<label>What would you like?<select name="plan"><option>Every month, £11</option><option>Gift, 3 months, £33 once</option><option>Gift, 6 months, £62 once</option></select></label>
+<button class="btn">Join</button>
+<p style="font-size:1rem;color:var(--soft)">You pay by card on the next page.</p>
+</form>
+</div>
+<svg class="art" viewBox="0 0 560 400" role="img" aria-label="An open letter with two seed packets"><rect width="560" height="400" fill="#e9dfc6"/><path d="M70 130h420v220H70z" fill="#fffdf6" stroke="#d9d0b8" stroke-width="3"/><path d="M70 130l210 130 210-130" fill="#f3ead2" stroke="#d9d0b8" stroke-width="3"/><g transform="rotate(-7 190 120)"><rect x="120" y="40" width="130" height="170" rx="5" fill="#2f6b4a"/><rect x="132" y="54" width="106" height="64" fill="#f6f1e4"/><path d="M185 112c-2-24-20-34-32-34 2 20 14 32 32 34zm0 0c0-28 18-42 34-42 0 22-12 38-34 42z" fill="#3f8460"/><text x="185" y="148" font-family="Georgia,serif" font-size="17" fill="#fff" text-anchor="middle">Greek basil</text></g><g transform="rotate(8 360 120)"><rect x="300" y="36" width="130" height="170" rx="5" fill="#c4512d"/><rect x="312" y="50" width="106" height="64" fill="#f6f1e4"/><circle cx="352" cy="84" r="15" fill="#d8432a"/><circle cx="382" cy="90" r="13" fill="#d8432a"/><text x="365" y="142" font-family="Georgia,serif" font-size="16" fill="#fff" text-anchor="middle">Tumbling</text><text x="365" y="162" font-family="Georgia,serif" font-size="16" fill="#fff" text-anchor="middle">tomato</text></g><rect x="420" y="280" width="48" height="56" fill="#c4512d" opacity=".85"/><path d="M426 322q18-26 36 0" stroke="#fffdf6" stroke-width="4" fill="none"/></svg>
+</section>
+<script>
+document.getElementById('f').addEventListener('submit', async e => {
+  e.preventDefault();
+  const r = await fetch('/api/subscribe', { method: 'POST', body: new FormData(e.target) });
+  document.querySelector('main').innerHTML = r.ok ? '<section><h1>Almost there</h1><p class="lead">We have sent you an email with the payment link. Your first letter leaves within two days of payment.</p></section>' : '<section><h1>That did not work</h1><p>Please try again.</p></section>';
+  scrollTo(0, 0);
+});
+</script>
+</main>
+<footer>Windowsill Post. Seeds by letter since 2021. hello@windowsillpost.example</footer>
+</body>
+</html>

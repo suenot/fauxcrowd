@@ -1,0 +1,7 @@
+#!/usr/bin/env node
+// The visitor's hand on the browser. Kept apart from the main command, so that its name gives nothing away.
+import { ask } from '../src/tabs.mjs';
+const [id, cmd = 'hello', ...args] = process.argv.slice(2);
+if (!id || id.startsWith('-')) { console.log('visit <tab> hello | start | scroll | tap | type | pick | key | back | look | decide | finish'); process.exit(id ? 0 : 1); }
+let stdin = ''; if (cmd === 'finish' && !args.length && !process.stdin.isTTY) for await (const c of process.stdin) stdin += c;
+try { console.log(await ask(id, cmd, args, stdin)); } catch (e) { console.log(e.cause ? 'The browser does not answer.' : e.message); process.exit(1); }

@@ -1,0 +1,2718 @@
+{
+ "title": "Windowsill Post: does putting the answers first bring more subscribers?",
+ "made": "2027-01-01T13:34:48.971Z",
+ "seed": 1,
+ "baseline": "story",
+ "visits": 24,
+ "visitors": 9,
+ "discarded": 0,
+ "compare": [
+  {
+   "variant": "answers",
+   "people": 9,
+   "up": 1,
+   "down": 0,
+   "diff": 0.05555555555555555,
+   "p": 1,
+   "wantDiff": 3.2222222222222223,
+   "wantP": 0.375,
+   "timeDiff": -21.799999999999997,
+   "timeP": 0.00390625,
+   "sooner": 9,
+   "later": 0,
+   "pAdjusted": 1,
+   "real": false
+  }
+ ],
+ "steady": {
+  "pairs": 6,
+  "same": 5,
+  "sameYes": 5
+ },
+ "switchesNeeded": 6,
+ "rows": [
+  {
+   "id": "b455",
+   "visitor": "nora",
+   "variant": "answers",
+   "round": 1,
+   "device": "phone",
+   "decision": "subscribe",
+   "why": "Never got round to buying seeds, £11 is ok, and I can stop from any email. Try a month or two.",
+   "yes": 1,
+   "through": true,
+   "t": 77.5,
+   "want": 78,
+   "words": 237.2,
+   "screens": 11,
+   "sections": {
+    "Two kinds of seed and how to grow them, by letter every month": {
+     "at": 1,
+     "spent": 29.4,
+     "shift": 42
+    },
+    "What was in the June letter": {
+     "at": 16.1,
+     "spent": 0,
+     "shift": null
+    },
+    "What it costs and how to stop": {
+     "at": 33.7,
+     "spent": 24.2,
+     "shift": 13
+    },
+    "Never grown anything?": {
+     "at": 54.4,
+     "spent": 0,
+     "shift": null
+    },
+    "Questions": {
+     "at": 62.1,
+     "spent": 13.7,
+     "shift": 17
+    },
+    "Join Windowsill Post": {
+     "at": 80,
+     "spent": 10.1,
+     "shift": 6
+    },
+    "Almost there": {
+     "at": 122,
+     "spent": 0,
+     "shift": null
+    }
+   },
+   "path": [
+    [
+     14.4,
+     "Two kinds of seed and how to grow them, by letter every month",
+     "full",
+     35,
+     "£11 for two packets? But stop with one tap, good. What's in it?"
+    ],
+    [
+     32,
+     "Two kinds of seed and how to grow them, by letter every month",
+     "full",
+     42,
+     "Basil and trailing tomato, I'd actually grow those. Packets are £2 in Tesco though"
+    ],
+    [
+     52.7,
+     "What it costs and how to stop",
+     "full",
+     55,
+     "No call, no form to stop. That's the meal kit thing sorted"
+    ],
+    [
+     59.6,
+     "What it costs and how to stop",
+     "skim",
+     55,
+     "One window, two pots a month... fills up fast. And what about winter?"
+    ],
+    [
+     72.7,
+     "Questions",
+     "skim",
+     60,
+     "Skip next month link, good, I could do every other month"
+    ],
+    [
+     77.5,
+     "Questions",
+     "skim",
+     72,
+     "Bit dear for two packets but first one comes this week. Go on."
+    ],
+    [
+     77.5,
+     null,
+     "glance",
+     72,
+     "Let's see what they ask for"
+    ],
+    [
+     90.1,
+     "Join Windowsill Post",
+     "full",
+     75,
+     "Short form, fine"
+    ],
+    [
+     96,
+     "Join Windowsill Post",
+     "glance",
+     75,
+     "Email's where the stop link comes, so the proper one"
+    ],
+    [
+     105.5,
+     "Join Windowsill Post",
+     "glance",
+     75,
+     "Envelope will fit the letterbox downstairs"
+    ],
+    [
+     119.5,
+     "Join Windowsill Post",
+     "skim",
+     78,
+     "Every month, £11, same as it said. Done."
+    ]
+   ],
+   "finished": true,
+   "answers": {
+    "offer": "two packets of windowsill seeds and a page on how to grow them, posted every month",
+    "price": "£11 a month with postage",
+    "decided_where": "the bottom of the Questions page, by the line that the first letter leaves within two days and the Join button",
+    "tipped": "stopping or skipping is one tap in any email, no call and no form, and I never got round to buying seeds myself",
+    "lost": "nowhere really, though £11 for two packets made me pause when supermarket ones are a couple of quid",
+    "missing": "what comes in the winter months, and whether two new things every month fit on one window",
+    "annoyed": "the form said I pay by card on the next page, then it was a payment link by email instead",
+    "liked": "it shows what was actually in the June letter, and says how to stop right next to the price"
+   }
+  },
+  {
+   "id": "t357",
+   "visitor": "priya",
+   "variant": "answers",
+   "round": 1,
+   "device": "phone",
+   "decision": "later",
+   "why": "Skipping is easy and the price is fine, but nothing says it works for a five and eight year old, or whether I have to go and buy pots and compost. Not sorting that out in the car.",
+   "yes": 0,
+   "through": false,
+   "t": 66.4,
+   "want": 30,
+   "words": 171.9,
+   "screens": 6,
+   "sections": {
+    "Two kinds of seed and how to grow them, by letter every month": {
+     "at": 1,
+     "spent": 18.2,
+     "shift": 28
+    },
+    "What was in the June letter": {
+     "at": 16.1,
+     "spent": 0,
+     "shift": null
+    },
+    "What it costs and how to stop": {
+     "at": 22.6,
+     "spent": 24.2,
+     "shift": 10
+    },
+    "Never grown anything?": {
+     "at": 43.2,
+     "spent": 0,
+     "shift": null
+    },
+    "Questions": {
+     "at": 51,
+     "spent": 13.7,
+     "shift": -8
+    }
+   },
+   "path": [
+    [
+     14.4,
+     "Two kinds of seed and how to grow them, by letter every month",
+     "full",
+     25,
+     "Seeds by post, skip with a tap, good. Would the kids care though?"
+    ],
+    [
+     20.9,
+     "Two kinds of seed and how to grow them, by letter every month",
+     "skim",
+     28,
+     "Up in six days, kids could manage that. No pots or soil then?"
+    ],
+    [
+     41.5,
+     "What it costs and how to stop",
+     "full",
+     38,
+     "One tap skip, that's what I need. £11 for two seed packets though..."
+    ],
+    [
+     48.5,
+     "What it costs and how to stop",
+     "skim",
+     38,
+     "Nothing about children. Do I need to buy pots and compost? Check questions."
+    ],
+    [
+     61.5,
+     "Questions",
+     "skim",
+     40,
+     "Skipping is clear and easy. Still looking for kids and pots."
+    ],
+    [
+     66.4,
+     "Questions",
+     "skim",
+     30,
+     "Nice, but one more thing to organise. Maybe at the weekend."
+    ]
+   ],
+   "finished": true,
+   "answers": {
+    "offer": "two packets of seeds and a growing instruction letter posted to you each month, for a windowsill",
+    "price": "£11 a month with postage; as a present £33 for three months or £62 for six",
+    "decided_where": "the bottom of the Questions page, by the Join button",
+    "tipped": "no word about children or about what I need to have at home, so it felt like another thing for me to organise",
+    "lost": "on the Questions page, when it mostly repeated what I had already read on the first page",
+    "missing": "whether a five and an eight year old can do it, and whether pots and compost are included or I have to buy them",
+    "annoyed": "the questions did not answer the ones I actually had",
+    "liked": "skip or stop with one tap in any email, and a letter rather than another box piling up"
+   }
+  },
+  {
+   "id": "f138",
+   "visitor": "george",
+   "variant": "story",
+   "round": 1,
+   "device": "desktop",
+   "decision": "leave",
+   "why": "Eleven pounds for two packets, no proper variety names, and it's meant for people who never grew anything",
+   "yes": 0,
+   "through": false,
+   "t": 156,
+   "want": 2,
+   "words": 452.1,
+   "screens": 5,
+   "sections": {
+    "Every window is waiting for something green": {
+     "at": 1,
+     "spent": 37.8,
+     "shift": 0
+    },
+    "The biscuit tin": {
+     "at": 1,
+     "spent": 0,
+     "shift": null
+    },
+    "Letters up the stairs": {
+     "at": 40.5,
+     "spent": 7.5,
+     "shift": 3
+    },
+    "What we believe": {
+     "at": 49.8,
+     "spent": 0,
+     "shift": null
+    },
+    "So we kept writing": {
+     "at": 49.8,
+     "spent": 47.6,
+     "shift": 1
+    },
+    "Have a letter of your own": {
+     "at": 49.8,
+     "spent": 1,
+     "shift": 0
+    },
+    "Questions": {
+     "at": 102.5,
+     "spent": 53.5,
+     "shift": -2
+    }
+   },
+   "path": [
+    [
+     38.8,
+     "Every window is waiting for something green",
+     "full",
+     0,
+     "Forty twists with names in pencil, I had a tin like that. Selling what?"
+    ],
+    [
+     48.1,
+     "Letters up the stairs",
+     "skim",
+     3,
+     "Seeds by post then. Tumbling tomato, but which one? Tumbling Tom? No proper names."
+    ],
+    [
+     97.4,
+     "So we kept writing",
+     "full",
+     4,
+     "Eleven pound for two packets? That's three quid's worth. Which varieties, mind?"
+    ],
+    [
+     100,
+     "Have a letter of your own",
+     "skim",
+     4,
+     "Let me see if they say the actual varieties anywhere"
+    ],
+    [
+     156,
+     "Questions",
+     "full",
+     2,
+     "It's for beginners. I could get five packets for that down the garden centre."
+    ]
+   ],
+   "finished": true,
+   "answers": {
+    "offer": "two kinds of windowsill seed a month in a letter, with a page on how to grow them",
+    "price": "£11 a month, postage included; £33 for three months as a present",
+    "decided_where": "the Questions page, at the bit saying most of their readers had never grown anything",
+    "tipped": "£11 for two packets I know cost a pound or two each, and only 'Greek basil' and 'a tumbling tomato' to go on",
+    "lost": "the 'What we believe' boxes, and waiting until near the bottom to learn what it was and the price",
+    "missing": "a list of the past months' seeds with proper variety names, and something I can't get at the garden centre",
+    "annoyed": "'a tumbling tomato' with no variety name",
+    "liked": "the gran's biscuit tin with the names in pencil, and that you can stop with one tap"
+   }
+  },
+  {
+   "id": "k631",
+   "visitor": "ines",
+   "variant": "answers",
+   "round": 1,
+   "device": "phone",
+   "decision": "subscribe",
+   "why": "11 is small, posts to EU, and I take the three months that end by themselves, so nobody keeps charging me",
+   "yes": 1,
+   "through": true,
+   "t": 70.7,
+   "want": 75,
+   "words": 180.1,
+   "screens": 13,
+   "sections": {
+    "Two kinds of seed and how to grow them, by letter every month": {
+     "at": 1,
+     "spent": 18.2,
+     "shift": 32
+    },
+    "What was in the June letter": {
+     "at": 16.1,
+     "spent": 0,
+     "shift": null
+    },
+    "What it costs and how to stop": {
+     "at": 22.6,
+     "spent": 24.2,
+     "shift": 25
+    },
+    "Never grown anything?": {
+     "at": 43.2,
+     "spent": 0,
+     "shift": null
+    },
+    "Where it comes from": {
+     "at": 50.2,
+     "spent": 6.3,
+     "shift": 3
+    },
+    "Join Windowsill Post": {
+     "at": 60.6,
+     "spent": 10.1,
+     "shift": 15
+    },
+    "Almost there": {
+     "at": 109.8,
+     "spent": 0,
+     "shift": null
+    }
+   },
+   "path": [
+    [
+     14.4,
+     "Two kinds of seed and how to grow them, by letter every month",
+     "full",
+     25,
+     "clear. seeds by post, 11 pounds. stop with one tap, we'll see"
+    ],
+    [
+     20.9,
+     "Two kinds of seed and how to grow them, by letter every month",
+     "skim",
+     32,
+     "tumbling tomato, cute. but pounds... do they post to Lisbon?"
+    ],
+    [
+     41.5,
+     "What it costs and how to stop",
+     "full",
+     50,
+     "EU same price, good. one tap to stop, no form. what about being charged?"
+    ],
+    [
+     48.5,
+     "What it costs and how to stop",
+     "skim",
+     55,
+     "gift ends by itself, that's the safe way. who are these people?"
+    ],
+    [
+     56.4,
+     "Where it comes from",
+     "skim",
+     58,
+     "sweet story. no real photos though. let me see what the form asks"
+    ],
+    [
+     58.1,
+     "What it costs and how to stop",
+     "glance",
+     60,
+     "want to see if it takes my card straight away"
+    ],
+    [
+     70.7,
+     "Join Windowsill Post",
+     "full",
+     72,
+     "short form. I'll take the three months one, it stops alone"
+    ],
+    [
+     70.7,
+     null,
+     "skim",
+     72,
+     "where's the three months option"
+    ],
+    [
+     73.2,
+     "Join Windowsill Post",
+     "full",
+     74,
+     "paid once. good, a present to my kitchen"
+    ],
+    [
+     75.7,
+     "Join Windowsill Post",
+     "glance",
+     74,
+     "ok, quick"
+    ],
+    [
+     81.3,
+     "Join Windowsill Post",
+     "glance",
+     74,
+     "fine"
+    ],
+    [
+     90.5,
+     "Join Windowsill Post",
+     "glance",
+     74,
+     "one address field, nice"
+    ],
+    [
+     107.3,
+     "Join Windowsill Post",
+     "skim",
+     75,
+     "send it, my stop is soon"
+    ]
+   ],
+   "finished": true,
+   "answers": {
+    "offer": "two packets of seeds for the windowsill and a page on how to grow them, by post every month",
+    "price": "£11 a month with postage, or £33 once for three months as a present",
+    "decided_where": "the join form, short, with the price on top; I had already seen the cards about stopping and about the present",
+    "tipped": "the present is paid once and ends by itself, so nobody can keep charging me; and the same price to the EU",
+    "lost": "the grandmother story at the end, I only skimmed it; nothing else, the page is short",
+    "missing": "a real photo of the letter and of a grown plant, and the price in euros; I said yes without them but less surely",
+    "annoyed": "the form said I pay by card on the next page, then it was a payment link in an email instead, so I might put it off; and I had to choose a gift to get something that ends by itself",
+    "liked": "price and how to stop right at the top, the drawn seed packets, a form with only a few fields"
+   }
+  },
+  {
+   "id": "w365",
+   "visitor": "tomas",
+   "variant": "story",
+   "round": 1,
+   "device": "desktop",
+   "decision": "later",
+   "why": "£11 for two seed packets and a page, maybe six euro in a shop. Doesn't say if I need pots and compost. I'll look at the other results first.",
+   "yes": 0,
+   "through": false,
+   "t": 142.2,
+   "want": 22,
+   "words": 401.9,
+   "screens": 6,
+   "sections": {
+    "Every window is waiting for something green": {
+     "at": 1,
+     "spent": 11.3,
+     "shift": 3
+    },
+    "The biscuit tin": {
+     "at": 1,
+     "spent": 0,
+     "shift": null
+    },
+    "Letters up the stairs": {
+     "at": 14,
+     "spent": 7.5,
+     "shift": 2
+    },
+    "What we believe": {
+     "at": 23.3,
+     "spent": 0,
+     "shift": null
+    },
+    "So we kept writing": {
+     "at": 23.3,
+     "spent": 47.6,
+     "shift": 13
+    },
+    "Have a letter of your own": {
+     "at": 23.3,
+     "spent": 1,
+     "shift": 0
+    },
+    "Questions": {
+     "at": 76.1,
+     "spent": 53.5,
+     "shift": 14
+    },
+    "Join Windowsill Post": {
+     "at": 132,
+     "spent": 10.1,
+     "shift": -10
+    }
+   },
+   "path": [
+    [
+     12.3,
+     "Every window is waiting for something green",
+     "skim",
+     3,
+     "Nice picture. A granny story. What do they sell and for how much?"
+    ],
+    [
+     21.6,
+     "Letters up the stairs",
+     "skim",
+     5,
+     "So seeds in an envelope, I think. Still no price, still Ada."
+    ],
+    [
+     70.9,
+     "So we kept writing",
+     "full",
+     18,
+     "£11 for two seed packets? Three euro each in Woodies. Free replacement is decent though."
+    ],
+    [
+     73.6,
+     "Have a letter of your own",
+     "skim",
+     18,
+     "Do I need pots and soil? Can I stop when it all dies?"
+    ],
+    [
+     129.5,
+     "Questions",
+     "full",
+     32,
+     "Stopping is easy, good. Nothing about pots or compost. See what joining asks."
+    ],
+    [
+     142.2,
+     "Join Windowsill Post",
+     "full",
+     22,
+     "Not handing over my address yet. Check what else is out there."
+    ]
+   ],
+   "finished": true,
+   "answers": {
+    "offer": "a letter each month with two kinds of seed for a windowsill and a page telling you what to do week by week",
+    "price": "£11 a month, postage included; as a present £33 for three months or £62 for six",
+    "decided_where": "the join form, with the empty name and address fields and £11 every month",
+    "tipped": "two packets of seed would cost me maybe six euro in a shop, so I am paying double for a page of instructions, and I had only opened two results",
+    "lost": "the start: granny, biscuit tin, what we believe. I had to go nearly to the bottom to learn what it is and what it costs",
+    "missing": "whether pots and compost are included or what I have to buy myself, a look at the actual instruction page, and a price in euro",
+    "annoyed": "the story before the facts, and no plain list of what is in the envelope",
+    "liked": "stopping is one tap in any email, a free packet if nothing comes up, and they say most people had never grown anything"
+   }
+  },
+  {
+   "id": "f692",
+   "visitor": "bea",
+   "variant": "story",
+   "round": 1,
+   "device": "desktop",
+   "decision": "leave",
+   "why": "It's packets of seeds for a windowsill. I need big grown plants, no windows, someone to water them.",
+   "yes": 0,
+   "through": false,
+   "t": 30.4,
+   "want": 0,
+   "words": 82.8,
+   "screens": 2,
+   "sections": {
+    "Every window is waiting for something green": {
+     "at": 1,
+     "spent": 11.3,
+     "shift": 0
+    },
+    "The biscuit tin": {
+     "at": 1,
+     "spent": 0,
+     "shift": null
+    },
+    "What we believe": {
+     "at": 14.7,
+     "spent": 0,
+     "shift": null
+    },
+    "So we kept writing": {
+     "at": 14.7,
+     "spent": 15.7,
+     "shift": 0
+    },
+    "Have a letter of your own": {
+     "at": 14.7,
+     "spent": 0,
+     "shift": null
+    }
+   },
+   "path": [
+    [
+     12.3,
+     "Every window is waiting for something green",
+     "skim",
+     0,
+     "A grandma story. Windows. We have no windows. Do they deliver plants?"
+    ],
+    [
+     30.4,
+     "So we kept writing",
+     "skim",
+     0,
+     "Seeds by post. Not plants. Next tab."
+    ]
+   ],
+   "finished": true,
+   "answers": {
+    "offer": "a monthly letter with two kinds of seed to grow on your windowsill",
+    "price": "£11 a month, postage included",
+    "decided_where": "the 'So we kept writing' bit, where it says two kinds of seed each month, with the price just below",
+    "tipped": "it's seeds you grow yourself on a windowsill, and I need big ready-grown plants for an office with no windows, looked after by someone else",
+    "lost": "at the top: a grandmother and a biscuit tin, and nothing saying what they actually sell",
+    "missing": "nothing they could add, it's a different product: large grown plants, delivery to an office, someone to maintain them",
+    "annoyed": "had to scroll past the family story to find out it was seeds",
+    "liked": "the price is stated plainly with postage in it"
+   }
+  },
+  {
+   "id": "n782",
+   "visitor": "leo",
+   "variant": "story",
+   "round": 1,
+   "device": "phone",
+   "decision": "leave",
+   "why": "£11 every month for two seed packets and a letter is too much for me, basil seeds are a quid or two in a shop, and I'd forget to water them anyway",
+   "yes": 0,
+   "through": false,
+   "t": 111.2,
+   "want": 6,
+   "words": 303.2,
+   "screens": 7,
+   "sections": {
+    "Every window is waiting for something green": {
+     "at": 1,
+     "spent": 9.8,
+     "shift": 0
+    },
+    "The biscuit tin": {
+     "at": 12.5,
+     "spent": 8.8,
+     "shift": 3
+    },
+    "Letters up the stairs": {
+     "at": 23,
+     "spent": 6.5,
+     "shift": 0
+    },
+    "What we believe": {
+     "at": 31.5,
+     "spent": 0,
+     "shift": null
+    },
+    "So we kept writing": {
+     "at": 31.5,
+     "spent": 34.2,
+     "shift": 12
+    },
+    "Have a letter of your own": {
+     "at": 67.4,
+     "spent": 13,
+     "shift": -5
+    },
+    "Questions": {
+     "at": 83,
+     "spent": 26.5,
+     "shift": -4
+    }
+   },
+   "path": [
+    [
+     10.8,
+     "Every window is waiting for something green",
+     "full",
+     0,
+     "cute drawing, but what is this? a blog?"
+    ],
+    [
+     21.3,
+     "The biscuit tin",
+     "skim",
+     3,
+     "sweet gran story, looks like seeds in an envelope, how much"
+    ],
+    [
+     29.4,
+     "Letters up the stairs",
+     "skim",
+     3,
+     "ok more gran. what do I get and what's it cost?"
+    ],
+    [
+     65.7,
+     "So we kept writing",
+     "full",
+     15,
+     "finally: two seed packets a month by post. price?"
+    ],
+    [
+     80.5,
+     "Have a letter of your own",
+     "full",
+     10,
+     "£11 for two seed packets? pots and soil included? can I cancel?"
+    ],
+    [
+     94.5,
+     "Questions",
+     "skim",
+     18,
+     "easy to stop, good. do I need pots? what about forgetting to water"
+    ],
+    [
+     111.2,
+     "Questions",
+     "full",
+     6,
+     "nice idea, but that's a lot for seeds. I'll get basil at the shop"
+    ]
+   ],
+   "finished": true,
+   "answers": {
+    "offer": "a monthly letter with two packets of seeds for a windowsill and a page on what to do week by week",
+    "price": "£11 a month, postage included",
+    "decided_where": "the bottom of the Questions page, by the Join for £11 a month button",
+    "tipped": "£11 every month for two seed packets, when I can get basil seeds for a pound or two in a shop",
+    "lost": "the gran story at the start, I had to scroll most of the page to find out what they sell and the price",
+    "missing": "something cheaper or a one-off letter to try for myself, whether pots and soil are included, and help for someone who forgets to water",
+    "annoyed": "the first screen doesn't say what it is, just a button to read how it began",
+    "liked": "you can skip or stop with one tap from an email, and they send a new packet free if nothing comes up"
+   }
+  },
+  {
+   "id": "f748",
+   "visitor": "hanna",
+   "variant": "story",
+   "round": 1,
+   "device": "desktop",
+   "decision": "ask",
+   "why": "One name, one address: hers or mine? Will it say it is from me, and can it start for her birthday? I would email them before paying £62.",
+   "yes": 0,
+   "through": false,
+   "t": 149.4,
+   "want": 50,
+   "words": 408.9,
+   "screens": 9,
+   "sections": {
+    "Every window is waiting for something green": {
+     "at": 1,
+     "spent": 11.3,
+     "shift": 8
+    },
+    "The biscuit tin": {
+     "at": 1,
+     "spent": 0,
+     "shift": null
+    },
+    "Letters up the stairs": {
+     "at": 14,
+     "spent": 7.5,
+     "shift": 10
+    },
+    "What we believe": {
+     "at": 23.3,
+     "spent": 0,
+     "shift": null
+    },
+    "So we kept writing": {
+     "at": 23.3,
+     "spent": 47.6,
+     "shift": 17
+    },
+    "Have a letter of your own": {
+     "at": 23.3,
+     "spent": 3.3,
+     "shift": 0
+    },
+    "Questions": {
+     "at": 78.3,
+     "spent": 53.5,
+     "shift": 27
+    },
+    "Join Windowsill Post": {
+     "at": 134.3,
+     "spent": 10.1,
+     "shift": -12
+    }
+   },
+   "path": [
+    [
+     12.3,
+     "Every window is waiting for something green",
+     "skim",
+     8,
+     "Sweet story, but what is it and can I gift it?"
+    ],
+    [
+     21.6,
+     "Letters up the stairs",
+     "skim",
+     18,
+     "Seeds by post, lovely for her. Where is the price, is there a gift?"
+    ],
+    [
+     70.9,
+     "So we kept writing",
+     "full",
+     35,
+     "£11 a month, two seeds. But monthly, I want to pay once as a gift."
+    ],
+    [
+     75.8,
+     "Have a letter of your own",
+     "full",
+     35,
+     "No word about gifts. Let me look in the questions."
+    ],
+    [
+     131.8,
+     "Questions",
+     "full",
+     62,
+     "Paid once, ends by itself. Good. But button says monthly, where is the gift?"
+    ],
+    [
+     144.4,
+     "Join Windowsill Post",
+     "full",
+     58,
+     "Maybe the gift is in this list. Whose address do I put, hers?"
+    ],
+    [
+     146.9,
+     "Join Windowsill Post",
+     "full",
+     62,
+     "62 is a touch over, but six months is a proper present."
+    ],
+    [
+     149.4,
+     "Join Windowsill Post",
+     "full",
+     50,
+     "Nowhere to say who it is for or when. I'll write to them."
+    ],
+    [
+     149.4,
+     null,
+     "glance",
+     50,
+     "Their email was at the bottom, I'll copy it."
+    ]
+   ],
+   "finished": true,
+   "answers": {
+    "offer": "a monthly letter with two kinds of windowsill seeds and a page on how to grow them",
+    "price": "£11 a month; as a gift £33 for three months or £62 for six, paid once",
+    "decided_where": "the join form with the six month gift chosen in the list",
+    "tipped": "the form has one name and one address and does not say whether they are mine or my sister's, or when the gift would start",
+    "lost": "the start is all family story; I did not know what was sold or that it could be a gift until the questions page",
+    "missing": "a place for her name and address, a start date near her birthday, and a line saying who it is from",
+    "annoyed": "gifts are not mentioned on the front page, and the gift choice is hidden in a drop-down under a monthly heading",
+    "liked": "the gift is paid once, ends by itself and is never charged again; a new packet if nothing comes up"
+   }
+  },
+  {
+   "id": "m793",
+   "visitor": "oskar",
+   "variant": "answers",
+   "round": 1,
+   "device": "phone",
+   "decision": "leave",
+   "why": "Two packets a month for a windowsill. I need hundreds, wholesale, with invoice. Next tab.",
+   "yes": 0,
+   "through": false,
+   "t": 5,
+   "want": 0,
+   "words": 12.299999999999999,
+   "screens": 1,
+   "sections": {
+    "Two kinds of seed and how to grow them, by letter every month": {
+     "at": 1,
+     "spent": 4,
+     "shift": 0
+    }
+   },
+   "path": [
+    [
+     5,
+     "Two kinds of seed and how to grow them, by letter every month",
+     "skim",
+     0,
+     "hobby subscription for one windowsill, not a supplier"
+    ]
+   ],
+   "finished": true,
+   "answers": {
+    "offer": "a monthly letter with two kinds of seed for people growing on a windowsill",
+    "price": "£11 a month with postage",
+    "decided_where": "the first screen: headline, price, and the drawing of pots on a window",
+    "tipped": "two kinds of seed a month for an ordinary windowsill; I buy hundreds of packets for a shop",
+    "lost": "right at the headline, it was clear this is for hobby growers at home",
+    "missing": "wholesale quantities, a trade price list and an invoice; I did not see any of that on the first screen and did not look further",
+    "annoyed": null,
+    "liked": "it says at once what it is and what it costs, so I lost no time"
+   }
+  },
+  {
+   "id": "z315",
+   "visitor": "ines",
+   "variant": "story",
+   "round": 1,
+   "device": "phone",
+   "decision": "later",
+   "why": "Price and easy stop are fine, but I only saw drawings, never the real letter. Not typing my card on a tram for that.",
+   "yes": 0,
+   "through": false,
+   "t": 86.7,
+   "want": 35,
+   "words": 229.70000000000002,
+   "screens": 6,
+   "sections": {
+    "Every window is waiting for something green": {
+     "at": 1,
+     "spent": 9.8,
+     "shift": 0
+    },
+    "The biscuit tin": {
+     "at": 12.5,
+     "spent": 8.8,
+     "shift": 8
+    },
+    "Letters up the stairs": {
+     "at": 23,
+     "spent": 1.1,
+     "shift": 2
+    },
+    "So we kept writing": {
+     "at": 26.5,
+     "spent": 33.6,
+     "shift": 30
+    },
+    "Have a letter of your own": {
+     "at": 26.5,
+     "spent": 0,
+     "shift": null
+    },
+    "Questions": {
+     "at": 62.5,
+     "spent": 11.5,
+     "shift": 10
+    },
+    "Join Windowsill Post": {
+     "at": 76.6,
+     "spent": 10.1,
+     "shift": -15
+    }
+   },
+   "path": [
+    [
+     10.8,
+     "Every window is waiting for something green",
+     "full",
+     0,
+     "sweet drawing, but what is it? plants? seeds?"
+    ],
+    [
+     21.3,
+     "The biscuit tin",
+     "skim",
+     8,
+     "story, skip. oh, seed packets in an envelope, cute"
+    ],
+    [
+     24.1,
+     "Letters up the stairs",
+     "glance",
+     10,
+     "seeds by post I guess. where's the price? beliefs, no thanks"
+    ],
+    [
+     60,
+     "So we kept writing",
+     "full",
+     40,
+     "11 a month, ships to EU, ok. but how do I cancel? candle trauma"
+    ],
+    [
+     74.1,
+     "Questions",
+     "skim",
+     50,
+     "one tap to stop, good. still no real photo. see what join asks"
+    ],
+    [
+     86.7,
+     "Join Windowsill Post",
+     "full",
+     35,
+     "short form, fine, but what does the real thing look like?"
+    ]
+   ],
+   "finished": true,
+   "answers": {
+    "offer": "a letter by post each month with two kinds of seed for the windowsill and a page on how to grow them",
+    "price": "£11 a month, postage included",
+    "decided_where": "the join form, with name, email, address and card on the next page",
+    "tipped": "I had only seen drawings, not the real letter or a real kitchen with the plants, so I did not feel like giving my card on the tram",
+    "lost": "the grandmother story and the beliefs part, I flicked past them looking for what it is and the price",
+    "missing": "real photos of what arrives and how it looks on a window after some weeks",
+    "annoyed": "the first screen does not say what they sell, and the price is at the very bottom",
+    "liked": "the drawings and colours, and that you can stop with one tap from any email"
+   }
+  },
+  {
+   "id": "t237",
+   "visitor": "bea",
+   "variant": "answers",
+   "round": 1,
+   "device": "desktop",
+   "decision": "leave",
+   "why": "It's seeds by post to grow on a windowsill. I need big grown plants for an office with no windows, looked after by someone.",
+   "yes": 0,
+   "through": false,
+   "t": 8.9,
+   "want": 0,
+   "words": 24.3,
+   "screens": 1,
+   "sections": {
+    "Two kinds of seed and how to grow them, by letter every month": {
+     "at": 1,
+     "spent": 7.9,
+     "shift": 0
+    },
+    "What was in the June letter": {
+     "at": 1,
+     "spent": 0,
+     "shift": null
+    }
+   },
+   "path": [
+    [
+     8.9,
+     "Two kinds of seed and how to grow them, by letter every month",
+     "skim",
+     0,
+     "Seeds? No. I need actual big plants, and we have no windows."
+    ]
+   ],
+   "finished": true,
+   "answers": {
+    "offer": "two packets of seeds and a how-to-grow letter in the post every month",
+    "price": "£11 a month with postage",
+    "decided_where": "the first screen, the big headline about seed and the picture of a sunny windowsill",
+    "tipped": "it's seeds to grow yourself on a windowsill; I want big ready-grown plants for an office with no windows, with someone else looking after them",
+    "lost": "straight away, at the word seed in the headline",
+    "missing": "it's a different product from what I need: large grown plants that cope without daylight, delivered and maintained",
+    "annoyed": null,
+    "liked": "it said what it is and what it costs right at the top, so I didn't waste time"
+   }
+  },
+  {
+   "id": "h471",
+   "visitor": "george",
+   "variant": "answers",
+   "round": 1,
+   "device": "desktop",
+   "decision": "leave",
+   "why": "Eleven pounds for two common packets with no proper variety names. It's for people who've never grown anything. I can get both at the garden centre for three or four quid.",
+   "yes": 0,
+   "through": false,
+   "t": 106.4,
+   "want": 2,
+   "words": 305,
+   "screens": 4,
+   "sections": {
+    "Two kinds of seed and how to grow them, by letter every month": {
+     "at": 1,
+     "spent": 26.4,
+     "shift": 6
+    },
+    "What was in the June letter": {
+     "at": 1,
+     "spent": 0,
+     "shift": null
+    },
+    "What it costs and how to stop": {
+     "at": 29.1,
+     "spent": 27.7,
+     "shift": -2
+    },
+    "Never grown anything?": {
+     "at": 58.5,
+     "spent": 0,
+     "shift": null
+    },
+    "Where it comes from": {
+     "at": 58.5,
+     "spent": 32.6,
+     "shift": -1
+    },
+    "Questions": {
+     "at": 93.6,
+     "spent": 12.7,
+     "shift": -1
+    }
+   },
+   "path": [
+    [
+     27.4,
+     "Two kinds of seed and how to grow them, by letter every month",
+     "full",
+     6,
+     "Eleven pound for two packets? Greek basil's in any garden centre. Which tomato, mind?"
+    ],
+    [
+     56.8,
+     "What it costs and how to stop",
+     "full",
+     4,
+     "Fair on stopping. Still no variety names. I'd pay three quid for that lot."
+    ],
+    [
+     91.1,
+     "Where it comes from",
+     "full",
+     3,
+     "Nice about the gran. It's for beginners, not me. See if questions names any varieties."
+    ],
+    [
+     106.4,
+     "Questions",
+     "skim",
+     2,
+     "Nothing on varieties. Not for me, love."
+    ]
+   ],
+   "finished": true,
+   "answers": {
+    "offer": "two packets of seed and a page of growing instructions posted to you every month, for beginners",
+    "price": "£11 a month with postage",
+    "decided_where": "the Questions page, after I'd read down the whole front page",
+    "tipped": "eleven pounds for Greek basil and a tumbling tomato, which I can get at the garden centre for a few quid, and no proper variety names",
+    "lost": "at 'Never grown anything?' - most of their readers are beginners, and I had an allotment twenty years",
+    "missing": "proper names of the varieties, and some I can't find in the shops; a list of what came in other months",
+    "annoyed": "'Tumbling tomato' with no variety given - which one?",
+    "liked": "price and how to stop are said straight out, and the bit about the gran with her biscuit tin of seeds"
+   }
+  },
+  {
+   "id": "g236",
+   "visitor": "tomas",
+   "variant": "answers",
+   "round": 1,
+   "device": "desktop",
+   "decision": "later",
+   "why": "Honest and simple, but 13 euro for two seed packets and a page is double the shop, and nobody says what pots or compost I need. I'll look at the other results and maybe come back.",
+   "yes": 0,
+   "through": false,
+   "t": 141.5,
+   "want": 25,
+   "words": 405,
+   "screens": 5,
+   "sections": {
+    "Two kinds of seed and how to grow them, by letter every month": {
+     "at": 1,
+     "spent": 26.4,
+     "shift": 12
+    },
+    "What was in the June letter": {
+     "at": 1,
+     "spent": 27.7,
+     "shift": 13
+    },
+    "What it costs and how to stop": {
+     "at": 29.1,
+     "spent": 25.4,
+     "shift": 7
+    },
+    "Never grown anything?": {
+     "at": 58.5,
+     "spent": 0,
+     "shift": null
+    },
+    "Where it comes from": {
+     "at": 58.5,
+     "spent": 0,
+     "shift": null
+    },
+    "Questions": {
+     "at": 86.5,
+     "spent": 42.4,
+     "shift": -2
+    },
+    "Join Windowsill Post": {
+     "at": 131.4,
+     "spent": 10.1,
+     "shift": -5
+    }
+   },
+   "path": [
+    [
+     27.4,
+     "Two kinds of seed and how to grow them, by letter every month",
+     "full",
+     12,
+     "Clear enough. Pounds though. Two seed packets for 11? Packets are about 3 each."
+    ],
+    [
+     56.8,
+     "What was in the June letter",
+     "full",
+     25,
+     "Ireland same price, good. Free packet if it fails. Do I need pots and soil though?"
+    ],
+    [
+     84,
+     "What it costs and how to stop",
+     "full",
+     32,
+     "That's me, never grown anything. Check the questions: soil, pots, what 11 covers."
+    ],
+    [
+     128.9,
+     "Questions",
+     "full",
+     30,
+     "Nothing on pots or compost. 11 pounds, 13 euro, for six euro of seed. See the form."
+    ],
+    [
+     141.5,
+     "Join Windowsill Post",
+     "full",
+     25,
+     "Could try one month. But still need pots and soil. Not at my desk today."
+    ]
+   ],
+   "finished": true,
+   "answers": {
+    "offer": "Two packets of easy seeds and a page of week-by-week instructions posted to you every month",
+    "price": "£11 a month with postage, same to Ireland; as a present £33 for three months or £62 for six",
+    "decided_where": "The join form, with name, email, address and 'Every month, £11'",
+    "tipped": "I did the sum: about 13 euro for two seed packets I could get for about six in a shop, and I would still have to buy pots and compost myself",
+    "lost": "The questions page: it repeated what I had already read and did not answer what I wanted to know",
+    "missing": "What else I need to have at home (pots, compost, how much light) and what it costs, a price in euro, and what the following months bring, so I can see what the extra money buys",
+    "annoyed": "Price only in pounds although they post to Ireland",
+    "liked": "Says plainly what was in the June letter, one tap to stop, a free packet if nothing comes up, and that most readers had never grown anything"
+   }
+  },
+  {
+   "id": "t618",
+   "visitor": "hanna",
+   "variant": "answers",
+   "round": 1,
+   "device": "desktop",
+   "decision": "ask",
+   "why": "I want the six-month gift, but the form does not say whose name and address go in, whether a note goes with it, or if the first letter can wait for her birthday. I will email them first.",
+   "yes": 0,
+   "through": false,
+   "t": 133.7,
+   "want": 55,
+   "words": 366,
+   "screens": 8,
+   "sections": {
+    "Two kinds of seed and how to grow them, by letter every month": {
+     "at": 1,
+     "spent": 26.4,
+     "shift": 25
+    },
+    "What was in the June letter": {
+     "at": 1,
+     "spent": 0,
+     "shift": null
+    },
+    "What it costs and how to stop": {
+     "at": 29.1,
+     "spent": 27.7,
+     "shift": 35
+    },
+    "Questions": {
+     "at": 59.3,
+     "spent": 51.8,
+     "shift": 8
+    },
+    "Join Windowsill Post": {
+     "at": 113.7,
+     "spent": 13.399999999999999,
+     "shift": -13
+    }
+   },
+   "path": [
+    [
+     27.4,
+     "Two kinds of seed and how to grow them, by letter every month",
+     "full",
+     25,
+     "Nice for her balcony, but monthly. Can I give a fixed few months?"
+    ],
+    [
+     56.8,
+     "What it costs and how to stop",
+     "full",
+     60,
+     "Paid once, ends by itself. Exactly that. Now the questions first."
+    ],
+    [
+     111.2,
+     "Questions",
+     "full",
+     68,
+     "Never charged again, good. Button says monthly though; where is the gift?"
+    ],
+    [
+     123.8,
+     "Join Windowsill Post",
+     "full",
+     62,
+     "Whose name and address here, mine or hers? Look in the list for gift."
+    ],
+    [
+     126.3,
+     "Join Windowsill Post",
+     "full",
+     65,
+     "Six is two pounds over, fine. Does it now ask for her address?"
+    ],
+    [
+     128.8,
+     "Join Windowsill Post",
+     "full",
+     50,
+     "No place for her name, a card, or the birthday date. Who do I write to?"
+    ],
+    [
+     133.7,
+     "Join Windowsill Post",
+     "full",
+     55,
+     "There is an email. I'll write to them before I pay."
+    ],
+    [
+     133.7,
+     null,
+     "glance",
+     55,
+     "Write: can it start in her birthday month, with a note from me?"
+    ],
+    [
+     133.7,
+     null,
+     "glance",
+     55,
+     "Write: can it start in her birthday month, with a note from me?"
+    ]
+   ],
+   "finished": true,
+   "answers": {
+    "offer": "Two kinds of seed and a page on growing them, posted every month, also as a gift for three or six months",
+    "price": "£11 a month with postage; gift £33 for three months or £62 for six, paid once",
+    "decided_where": "The join form with the six-month gift chosen, and the email address at the bottom of the page",
+    "tipped": "The gift is paid once and ends by itself, which I wanted, but the form does not say whose name and address to put in or when it would start, so I would write to them first",
+    "lost": "On the join form: after I chose the gift nothing changed, it still said £11 a month and the first letter leaves within two days",
+    "missing": "A place for my sister's name and address apart from mine, a note from me, and a start date for her birthday",
+    "annoyed": "The buttons all say join for £11 a month, so I had to look for the gift in a drop-down list; the email address is not a link",
+    "liked": "Gift never charged again, said plainly in the questions; a tomato that hangs over a pot would suit her balcony; a free packet if nothing comes up"
+   }
+  },
+  {
+   "id": "d338",
+   "visitor": "oskar",
+   "variant": "story",
+   "round": 1,
+   "device": "phone",
+   "decision": "leave",
+   "why": "One pot on one sill, letters by post. I need hundreds of packets and an invoice.",
+   "yes": 0,
+   "through": false,
+   "t": 8.2,
+   "want": 0,
+   "words": 12.5,
+   "screens": 2,
+   "sections": {
+    "Every window is waiting for something green": {
+     "at": 1,
+     "spent": 2.9,
+     "shift": 0
+    },
+    "What we believe": {
+     "at": 7,
+     "spent": 1.1,
+     "shift": 0
+    }
+   },
+   "path": [
+    [
+     3.9,
+     "Every window is waiting for something green",
+     "skim",
+     0,
+     "Grandmother and biscuit tin. Where is the catalogue, the wholesale prices?"
+    ],
+    [
+     8.2,
+     "What we believe",
+     "glance",
+     0,
+     "Not a supplier. Next tab."
+    ]
+   ],
+   "finished": true,
+   "answers": {
+    "offer": "some kind of letters by post about growing a plant on your windowsill, for home people",
+    "price": null,
+    "decided_where": "the 'What we believe' cards, at 'One pot on one sill'",
+    "tipped": "'Small is enough, one pot on one sill' - that is the opposite of what I buy",
+    "lost": "at the first screen already: a grandmother and a biscuit tin instead of what they sell",
+    "missing": "a catalogue, wholesale prices, quantities, an invoice for a company",
+    "annoyed": "two screens and still not said plainly what is sold or for how much",
+    "liked": null
+   }
+  },
+  {
+   "id": "b659",
+   "visitor": "priya",
+   "variant": "story",
+   "round": 1,
+   "device": "phone",
+   "decision": "later",
+   "why": "Skipping is easy and £11 is fine, but nothing says it works for a five and eight year old, or whether I must buy pots and compost. Pick-up now; I'd ask the mum who posted it.",
+   "yes": 0,
+   "through": false,
+   "t": 129.3,
+   "want": 35,
+   "words": 359.7,
+   "screens": 7,
+   "sections": {
+    "Every window is waiting for something green": {
+     "at": 1,
+     "spent": 9.8,
+     "shift": 3
+    },
+    "The biscuit tin": {
+     "at": 12.5,
+     "spent": 8.8,
+     "shift": 3
+    },
+    "Letters up the stairs": {
+     "at": 23,
+     "spent": 6.5,
+     "shift": 1
+    },
+    "What we believe": {
+     "at": 31.1,
+     "spent": 6.2,
+     "shift": 0
+    },
+    "So we kept writing": {
+     "at": 39,
+     "spent": 29.3,
+     "shift": 21
+    },
+    "Have a letter of your own": {
+     "at": 39,
+     "spent": 0,
+     "shift": null
+    },
+    "Questions": {
+     "at": 70.9,
+     "spent": 56.8,
+     "shift": 7
+    }
+   },
+   "path": [
+    [
+     10.8,
+     "Every window is waiting for something green",
+     "full",
+     3,
+     "Pretty, but what is it? Plants? Skip the grandmother, what do I get"
+    ],
+    [
+     21.3,
+     "The biscuit tin",
+     "skim",
+     6,
+     "Story, story. Ah, seed packets in an envelope, is that the thing?"
+    ],
+    [
+     29.4,
+     "Letters up the stairs",
+     "skim",
+     7,
+     "So letters with seeds in? Nobody says a price or if it's for kids"
+    ],
+    [
+     37.3,
+     "What we believe",
+     "skim",
+     7,
+     "Cute lines, but I still don't know what comes or what it costs"
+    ],
+    [
+     68.4,
+     "So we kept writing",
+     "full",
+     28,
+     "£11, two seeds and a letter. Fits a drawer. Can I skip months?"
+    ],
+    [
+     109.3,
+     "Questions",
+     "full",
+     45,
+     "Skip in one tap, good. Anything about children? Pots and soil included?"
+    ],
+    [
+     129.3,
+     "Questions",
+     "full",
+     35,
+     "Nothing about kids. Do I need pots and soil? Maybe tonight"
+    ]
+   ],
+   "finished": true,
+   "answers": {
+    "offer": "a monthly letter with two kinds of windowsill seeds and a page on what to do week by week",
+    "price": "£11 a month, postage included; as a present £33 for three months or £62 for six",
+    "decided_where": "the bottom of the Questions page, with the 'Join for £11 a month' button",
+    "tipped": "Nothing said it suits children or whether I need to buy pots and compost myself, and I was about to do pick-up. Skipping with one tap kept it at 'later' and not 'no'.",
+    "lost": "the grandmother story and the 'what we believe' cards: several screens before I learned what comes and what it costs",
+    "missing": "whether a five and an eight year old can do it, what I need at home besides the letter, and a photo of a real letter",
+    "annoyed": "having to scroll almost the whole page to find out what they sell and the price",
+    "liked": "skip or stop with one tap from any email, it is only an envelope so no boxes piling up, and a free new packet if nothing grows"
+   }
+  },
+  {
+   "id": "x314",
+   "visitor": "nora",
+   "variant": "story",
+   "round": 1,
+   "device": "phone",
+   "decision": "subscribe",
+   "why": "Stopping is one tap in any email, so I can try a month or two for 11 pounds and get out",
+   "yes": 1,
+   "through": true,
+   "t": 128.3,
+   "want": 77,
+   "words": 387.7,
+   "screens": 12,
+   "sections": {
+    "Every window is waiting for something green": {
+     "at": 1,
+     "spent": 9.8,
+     "shift": 25
+    },
+    "The biscuit tin": {
+     "at": 12.5,
+     "spent": 8.8,
+     "shift": 5
+    },
+    "Letters up the stairs": {
+     "at": 23,
+     "spent": 6.5,
+     "shift": -5
+    },
+    "What we believe": {
+     "at": 31.1,
+     "spent": 6.2,
+     "shift": -3
+    },
+    "So we kept writing": {
+     "at": 39,
+     "spent": 29.3,
+     "shift": 18
+    },
+    "Have a letter of your own": {
+     "at": 39,
+     "spent": 0,
+     "shift": null
+    },
+    "Questions": {
+     "at": 70.9,
+     "spent": 55.8,
+     "shift": 32
+    },
+    "Join Windowsill Post": {
+     "at": 130.8,
+     "spent": 10.1,
+     "shift": 5
+    },
+    "Almost there": {
+     "at": 173.6,
+     "spent": 0,
+     "shift": null
+    }
+   },
+   "path": [
+    [
+     10.8,
+     "Every window is waiting for something green",
+     "full",
+     25,
+     "Pretty. But where are the seeds and how much a month?"
+    ],
+    [
+     21.3,
+     "The biscuit tin",
+     "skim",
+     30,
+     "Sweet gran story, skipping. Basil and tomato packets, that's what I want"
+    ],
+    [
+     29.4,
+     "Letters up the stairs",
+     "skim",
+     25,
+     "Still the story. Half the page gone and no price yet"
+    ],
+    [
+     37.3,
+     "What we believe",
+     "skim",
+     22,
+     "Not a bill, ha. But it is a bill, so how much?"
+    ],
+    [
+     68.4,
+     "So we kept writing",
+     "full",
+     40,
+     "£11 for two packets, hmm. Nothing about cancelling, checking that first"
+    ],
+    [
+     109.3,
+     "Questions",
+     "full",
+     60,
+     "One tap to stop, no call, no form. That's what I needed to see"
+    ],
+    [
+     128.3,
+     "Questions",
+     "full",
+     72,
+     "Pricey for seeds, but I never got round to buying any. Try it"
+    ],
+    [
+     128.3,
+     null,
+     "full",
+     72,
+     "Right, let's see what they ask for"
+    ],
+    [
+     140.9,
+     "Join Windowsill Post",
+     "full",
+     75,
+     "Short form, good"
+    ],
+    [
+     147.3,
+     "Join Windowsill Post",
+     "glance",
+     75,
+     "The stop link comes to this email, so a real one"
+    ],
+    [
+     157.4,
+     "Join Windowsill Post",
+     "glance",
+     75,
+     "Hope it fits through the letterbox downstairs"
+    ],
+    [
+     171.1,
+     "Join Windowsill Post",
+     "full",
+     77,
+     "Monthly, eleven pounds, fine. Go"
+    ]
+   ],
+   "finished": true,
+   "answers": {
+    "offer": "two kinds of windowsill seeds in a letter every month, with a page on what to do week by week",
+    "price": "£11 a month, postage included",
+    "decided_where": "the Questions page, at the bottom by the Join for £11 a month button, after reading the answer about stopping",
+    "tipped": "you stop with one tap from any email, no call and no form",
+    "lost": "the middle of the first page: gran's story and the beliefs, I skimmed it waiting for a price",
+    "missing": "nothing that stopped me, but the stopping bit should be next to the price, I had to go looking for it",
+    "annoyed": "price only at the very end of the page, and the form said I pay by card on the next page but then it was a link in an email",
+    "liked": "basil and tomato that suit one window, a free packet if nothing comes up, short form"
+   }
+  },
+  {
+   "id": "z746",
+   "visitor": "leo",
+   "variant": "answers",
+   "round": 1,
+   "device": "phone",
+   "decision": "leave",
+   "why": "£11 every month for two seed packets and a page. I can get basil seeds for a couple of quid, and I'd forget to water them anyway",
+   "yes": 0,
+   "through": false,
+   "t": 53.1,
+   "want": 5,
+   "words": 131.29999999999998,
+   "screens": 6,
+   "sections": {
+    "Two kinds of seed and how to grow them, by letter every month": {
+     "at": 1,
+     "spent": 18.2,
+     "shift": 10
+    },
+    "What was in the June letter": {
+     "at": 16.1,
+     "spent": 0,
+     "shift": null
+    },
+    "What it costs and how to stop": {
+     "at": 22.6,
+     "spent": 11,
+     "shift": 2
+    },
+    "Never grown anything?": {
+     "at": 29.9,
+     "spent": 0,
+     "shift": null
+    },
+    "Questions": {
+     "at": 37.7,
+     "spent": 13.7,
+     "shift": -7
+    }
+   },
+   "path": [
+    [
+     14.4,
+     "Two kinds of seed and how to grow them, by letter every month",
+     "full",
+     15,
+     "£11 for two packs of seeds? seeds are like 2 quid. what else is in it"
+    ],
+    [
+     20.9,
+     "Two kinds of seed and how to grow them, by letter every month",
+     "skim",
+     10,
+     "so two seed packets and a sheet of paper. no pots, no soil?"
+    ],
+    [
+     28.2,
+     "What it costs and how to stop",
+     "skim",
+     12,
+     "easy to stop, fair. still £11 for two packets, tesco basil is a quid"
+    ],
+    [
+     35.2,
+     "What it costs and how to stop",
+     "skim",
+     12,
+     "do they say anything about forgetting to water, or if I need pots"
+    ],
+    [
+     48.3,
+     "Questions",
+     "skim",
+     9,
+     "same stuff again. what about pots and soil"
+    ],
+    [
+     53.1,
+     "Questions",
+     "skim",
+     5,
+     "nah. one pack of basil from the shop and see if it survives"
+    ]
+   ],
+   "finished": true,
+   "answers": {
+    "offer": "two packets of seeds and a page on how to grow them, posted every month",
+    "price": "£11 a month with postage",
+    "decided_where": "the bottom of the Questions page, by the Join button",
+    "tipped": "£11 every month for two seed packets, when a pack in a shop is a couple of quid and I'd have a pile of them I never water",
+    "lost": "the Questions page mostly repeated what I had just read",
+    "missing": "whether I need to buy pots and soil, how much light and watering it takes, and a cheaper or one-off try, just herbs",
+    "annoyed": "nothing about pots or soil anywhere I looked",
+    "liked": "price is right at the top, and you can stop with one tap"
+   }
+  },
+  {
+   "id": "r926",
+   "visitor": "nora",
+   "variant": "story",
+   "round": 2,
+   "device": "phone",
+   "decision": "subscribe",
+   "why": "friend has it, one tap to stop, first letter in two days; £11 is a bit steep but I can try a month",
+   "yes": 1,
+   "through": true,
+   "t": 138.2,
+   "want": 75,
+   "words": 416.8,
+   "screens": 12,
+   "sections": {
+    "Every window is waiting for something green": {
+     "at": 1,
+     "spent": 9.8,
+     "shift": 12
+    },
+    "The biscuit tin": {
+     "at": 12.5,
+     "spent": 8.8,
+     "shift": 8
+    },
+    "Letters up the stairs": {
+     "at": 23,
+     "spent": 6.5,
+     "shift": -2
+    },
+    "What we believe": {
+     "at": 31.5,
+     "spent": 0,
+     "shift": null
+    },
+    "So we kept writing": {
+     "at": 31.5,
+     "spent": 34.2,
+     "shift": 20
+    },
+    "Have a letter of your own": {
+     "at": 67.4,
+     "spent": 13,
+     "shift": -3
+    },
+    "Questions": {
+     "at": 83,
+     "spent": 53.5,
+     "shift": 37
+    },
+    "Join Windowsill Post": {
+     "at": 140.7,
+     "spent": 10.1,
+     "shift": 3
+    },
+    "Almost there": {
+     "at": 178.1,
+     "spent": 0,
+     "shift": null
+    }
+   },
+   "path": [
+    [
+     10.8,
+     "Every window is waiting for something green",
+     "full",
+     12,
+     "pretty, but where's the seeds and what does it cost?"
+    ],
+    [
+     21.3,
+     "The biscuit tin",
+     "skim",
+     20,
+     "sweet story, I've got one window too. basil! price please"
+    ],
+    [
+     29.4,
+     "Letters up the stairs",
+     "skim",
+     18,
+     "lovely but still no price, get on with it"
+    ],
+    [
+     65.7,
+     "So we kept writing",
+     "full",
+     38,
+     "two seeds a month plus instructions, that's me. how much, how do I stop?"
+    ],
+    [
+     80.5,
+     "Have a letter of your own",
+     "full",
+     35,
+     "£11 for two packets, hmm. nothing about cancelling, checking that first"
+    ],
+    [
+     121.5,
+     "Questions",
+     "full",
+     58,
+     "one tap to stop, no call. that's what I wanted to hear"
+    ],
+    [
+     138.2,
+     "Questions",
+     "full",
+     72,
+     "go on then, one month, I can stop it from the email"
+    ],
+    [
+     138.2,
+     null,
+     "full",
+     72,
+     "let's see how long the form is"
+    ],
+    [
+     150.8,
+     "Join Windowsill Post",
+     "full",
+     74,
+     "short form, good"
+    ],
+    [
+     155.8,
+     "Join Windowsill Post",
+     "glance",
+     74,
+     "typing"
+    ],
+    [
+     164.2,
+     "Join Windowsill Post",
+     "glance",
+     74,
+     "monthly is already picked, fine"
+    ],
+    [
+     175.6,
+     "Join Windowsill Post",
+     "glance",
+     75,
+     "done, join"
+    ]
+   ],
+   "finished": true,
+   "answers": {
+    "offer": "two kinds of windowsill seeds in a letter every month, with a page on what to do week by week",
+    "price": "£11 a month, postage included",
+    "decided_where": "the bottom of the Questions page, by the Join for £11 a month button",
+    "tipped": "stopping is one tap from any email, no call and no form; and my friend already gets it",
+    "lost": "the start: a long story about the grandmother and the beliefs bit, no price until the very bottom",
+    "missing": "nothing big; I'd have liked to see what comes in the next letter, £11 is a lot for two packets",
+    "annoyed": "the form said I pay by card on the next page, then it said the payment link is in an email",
+    "liked": "the plain answer about skipping and stopping, a free packet if nothing comes up, a short form"
+   }
+  },
+  {
+   "id": "w940",
+   "visitor": "leo",
+   "variant": "story",
+   "round": 2,
+   "device": "phone",
+   "decision": "leave",
+   "why": "£11 every month for two seed packets is a lot, seeds cost a quid or two in a shop, and I'd forget to water them anyway",
+   "yes": 0,
+   "through": false,
+   "t": 100.7,
+   "want": 6,
+   "words": 271,
+   "screens": 7,
+   "sections": {
+    "Every window is waiting for something green": {
+     "at": 1,
+     "spent": 9.8,
+     "shift": 0
+    },
+    "The biscuit tin": {
+     "at": 12.5,
+     "spent": 8.8,
+     "shift": 3
+    },
+    "Letters up the stairs": {
+     "at": 23,
+     "spent": 6.5,
+     "shift": 0
+    },
+    "What we believe": {
+     "at": 31.5,
+     "spent": 0,
+     "shift": null
+    },
+    "So we kept writing": {
+     "at": 31.5,
+     "spent": 34.2,
+     "shift": 9
+    },
+    "Have a letter of your own": {
+     "at": 67.4,
+     "spent": 13,
+     "shift": -2
+    },
+    "Questions": {
+     "at": 83,
+     "spent": 16,
+     "shift": -4
+    }
+   },
+   "path": [
+    [
+     10.8,
+     "Every window is waiting for something green",
+     "full",
+     0,
+     "cute, but what is it? a blog? a shop?"
+    ],
+    [
+     21.3,
+     "The biscuit tin",
+     "skim",
+     3,
+     "nan story, fine. seeds in an envelope? how much"
+    ],
+    [
+     29.4,
+     "Letters up the stairs",
+     "skim",
+     3,
+     "ok more story. just tell me what you send and the price"
+    ],
+    [
+     65.7,
+     "So we kept writing",
+     "full",
+     12,
+     "right, two seed packets a month by post. price?"
+    ],
+    [
+     80.5,
+     "Have a letter of your own",
+     "full",
+     10,
+     "£11 for two seed packets? can I cancel, do I need pots?"
+    ],
+    [
+     94.5,
+     "Questions",
+     "skim",
+     18,
+     "easy to stop, good. do I still have to buy soil and pots?"
+    ],
+    [
+     100.7,
+     "Questions",
+     "skim",
+     6,
+     "nice idea but I'd just buy a basil pot at the supermarket"
+    ]
+   ],
+   "finished": true,
+   "answers": {
+    "offer": "two packets of seeds a month by post, with a letter telling you what to do week by week",
+    "price": "£11 a month, postage included",
+    "decided_where": "bottom of the Questions page, the button Join for £11 a month",
+    "tipped": "£11 every month for two seed packets, when seeds or a basil plant cost a pound or two in a shop, and I forget to water",
+    "lost": "the long grandmother story at the start, I had to scroll almost to the end to learn what they send and what it costs",
+    "missing": "a cheap one-off letter to try, herbs only, pots and soil in it or at least a word on whether I need to buy them, something for people who forget to water",
+    "annoyed": "the first screen does not say what it is, and the price is right at the bottom",
+    "liked": "you can skip or stop with one tap from an email, and they replace seeds that do not come up"
+   }
+  },
+  {
+   "id": "d135",
+   "visitor": "ines",
+   "variant": "answers",
+   "round": 2,
+   "device": "phone",
+   "decision": "subscribe",
+   "why": "11 is under my limit, posts to the EU, and I can stop from any email",
+   "yes": 1,
+   "through": true,
+   "t": 70.7,
+   "want": 78,
+   "words": 180.1,
+   "screens": 11,
+   "sections": {
+    "Two kinds of seed and how to grow them, by letter every month": {
+     "at": 1,
+     "spent": 18.2,
+     "shift": 32
+    },
+    "What was in the June letter": {
+     "at": 16.1,
+     "spent": 0,
+     "shift": null
+    },
+    "What it costs and how to stop": {
+     "at": 22.6,
+     "spent": 24.2,
+     "shift": 28
+    },
+    "Never grown anything?": {
+     "at": 43.2,
+     "spent": 0,
+     "shift": null
+    },
+    "Where it comes from": {
+     "at": 50.2,
+     "spent": 6.3,
+     "shift": 5
+    },
+    "Join Windowsill Post": {
+     "at": 60.6,
+     "spent": 10.1,
+     "shift": 13
+    },
+    "Almost there": {
+     "at": 104.5,
+     "spent": 0,
+     "shift": null
+    }
+   },
+   "path": [
+    [
+     14.4,
+     "Two kinds of seed and how to grow them, by letter every month",
+     "full",
+     25,
+     "cute, clear. pounds though, do they post to Lisbon?"
+    ],
+    [
+     20.9,
+     "Two kinds of seed and how to grow them, by letter every month",
+     "skim",
+     32,
+     "basil and a hanging tomato, sweet. drawings only, no real photo"
+    ],
+    [
+     41.5,
+     "What it costs and how to stop",
+     "full",
+     55,
+     "EU same price, one tap to stop. that's what the candle people hid"
+    ],
+    [
+     48.5,
+     "What it costs and how to stop",
+     "skim",
+     60,
+     "a gift that ends by itself, smart. who are these people?"
+    ],
+    [
+     56.4,
+     "Where it comes from",
+     "skim",
+     65,
+     "sweet grandma story. ok, back up to the join button, see the form"
+    ],
+    [
+     58.1,
+     "What it costs and how to stop",
+     "glance",
+     65,
+     "let me see if it asks for a card straight away"
+    ],
+    [
+     70.7,
+     "Join Windowsill Post",
+     "full",
+     75,
+     "short form, no surprises. fine, basil it is"
+    ],
+    [
+     70.7,
+     null,
+     "glance",
+     75,
+     "quick, before my stop"
+    ],
+    [
+     76.3,
+     "Join Windowsill Post",
+     "glance",
+     75,
+     "email, ok"
+    ],
+    [
+     85.5,
+     "Join Windowsill Post",
+     "glance",
+     75,
+     "whole address in one line, fine"
+    ],
+    [
+     102,
+     "Join Windowsill Post",
+     "glance",
+     78,
+     "every month, yes. join"
+    ]
+   ],
+   "finished": true,
+   "answers": {
+    "offer": "two packets of seeds and a page on growing them, posted to me every month for my windowsill",
+    "price": "£11 a month with postage",
+    "decided_where": "the join form, short, with the price and 'first letter leaves within two days' at the top",
+    "tipped": "it says plainly you can skip or stop with one tap in any email, and it posts to the EU for the same price, under my 20",
+    "lost": "only skimmed the grandmother story at the end; otherwise it was short enough",
+    "missing": "nothing that stopped me, but I would have liked a real photo of the letter and the grown plants, and a price in euros",
+    "annoyed": "the form said I pay by card on the next page, then it was a payment link by email instead, so I have to go and find it",
+    "liked": "short page, calm colours, the drawn seed packets, and a whole heading about what it costs and how to stop"
+   }
+  },
+  {
+   "id": "x365",
+   "visitor": "leo",
+   "variant": "answers",
+   "round": 2,
+   "device": "phone",
+   "decision": "leave",
+   "why": "£11 every month for two seed packets and a page is too much for me, I'd forget to water and a basil packet costs a couple of quid",
+   "yes": 0,
+   "through": false,
+   "t": 43.2,
+   "want": 5,
+   "words": 108.5,
+   "screens": 5,
+   "sections": {
+    "Two kinds of seed and how to grow them, by letter every month": {
+     "at": 1,
+     "spent": 18.2,
+     "shift": 8
+    },
+    "What was in the June letter": {
+     "at": 16.1,
+     "spent": 0,
+     "shift": null
+    },
+    "What it costs and how to stop": {
+     "at": 22.6,
+     "spent": 11,
+     "shift": -1
+    },
+    "Never grown anything?": {
+     "at": 29.9,
+     "spent": 0,
+     "shift": null
+    },
+    "Where it comes from": {
+     "at": 36.9,
+     "spent": 6.3,
+     "shift": -2
+    }
+   },
+   "path": [
+    [
+     14.4,
+     "Two kinds of seed and how to grow them, by letter every month",
+     "full",
+     15,
+     "£11 for two packets of seed? what else is in it"
+    ],
+    [
+     20.9,
+     "Two kinds of seed and how to grow them, by letter every month",
+     "skim",
+     8,
+     "so two packets and a sheet of paper. basil seeds are like £2"
+    ],
+    [
+     28.2,
+     "What it costs and how to stop",
+     "skim",
+     10,
+     "easy to stop, fair. but every month new pots, where do I put them"
+    ],
+    [
+     35.2,
+     "What it costs and how to stop",
+     "skim",
+     7,
+     "I'd forget to water and still be paying £11. could just buy basil"
+    ],
+    [
+     43.2,
+     "Where it comes from",
+     "skim",
+     5,
+     "sweet story about the nan, still not paying £11 a month"
+    ]
+   ],
+   "finished": true,
+   "answers": {
+    "offer": "two packets of seeds and a page on how to grow them, posted to you every month",
+    "price": "£11 a month with postage",
+    "decided_where": "the bottom of the page, the story about the grandmother, but I was mostly gone once I saw what is in the letter",
+    "tipped": "£11 every month for two seed packets and a sheet of paper, when basil seeds cost a couple of quid in a shop",
+    "lost": "at the list of what was in the June letter, it looked like very little for the money",
+    "missing": "a cheaper or one-off letter to try, and something for people who forget to water; also no idea if pots and soil are on me",
+    "annoyed": "nothing much, only drawings though, no photo of the real thing",
+    "liked": "price is right at the top and you can stop with one tap"
+   }
+  },
+  {
+   "id": "x559",
+   "visitor": "nora",
+   "variant": "answers",
+   "round": 2,
+   "device": "phone",
+   "decision": "subscribe",
+   "why": "It picks the seeds for me, first letter in two days, and I can stop from any email. One month is £11, fine.",
+   "yes": 1,
+   "through": true,
+   "t": 77.5,
+   "want": 78,
+   "words": 237.2,
+   "screens": 11,
+   "sections": {
+    "Two kinds of seed and how to grow them, by letter every month": {
+     "at": 1,
+     "spent": 29.4,
+     "shift": 35
+    },
+    "What was in the June letter": {
+     "at": 16.1,
+     "spent": 0,
+     "shift": null
+    },
+    "What it costs and how to stop": {
+     "at": 33.7,
+     "spent": 24.2,
+     "shift": 17
+    },
+    "Never grown anything?": {
+     "at": 54.4,
+     "spent": 0,
+     "shift": null
+    },
+    "Questions": {
+     "at": 62.1,
+     "spent": 13.7,
+     "shift": 20
+    },
+    "Join Windowsill Post": {
+     "at": 80,
+     "spent": 10.1,
+     "shift": 6
+    },
+    "Almost there": {
+     "at": 119.5,
+     "spent": 0,
+     "shift": null
+    }
+   },
+   "path": [
+    [
+     14.4,
+     "Two kinds of seed and how to grow them, by letter every month",
+     "full",
+     30,
+     "£11 for two seed packets, hmm. But stop in one tap, good"
+    ],
+    [
+     32,
+     "Two kinds of seed and how to grow them, by letter every month",
+     "full",
+     35,
+     "Basil and a little tomato, that's exactly my window. Still, eleven quid"
+    ],
+    [
+     52.7,
+     "What it costs and how to stop",
+     "full",
+     50,
+     "No call and no form to stop. That's what I needed to hear"
+    ],
+    [
+     59.6,
+     "What it costs and how to stop",
+     "skim",
+     52,
+     "Check the small print on stopping, and where do I put 24 pots a year"
+    ],
+    [
+     72.7,
+     "Questions",
+     "skim",
+     60,
+     "Skip and stop both in the email. Fine, I could skip when the sill's full"
+    ],
+    [
+     77.5,
+     "Questions",
+     "skim",
+     72,
+     "Leaves in two days. I'll try one and stop if it's not worth it"
+    ],
+    [
+     77.5,
+     null,
+     "skim",
+     72,
+     "Let's see what they ask for"
+    ],
+    [
+     90.1,
+     "Join Windowsill Post",
+     "full",
+     75,
+     "Short form, good. Card on the next page"
+    ],
+    [
+     96,
+     "Join Windowsill Post",
+     "glance",
+     75,
+     "my normal email, the stop link comes there"
+    ],
+    [
+     105.5,
+     "Join Windowsill Post",
+     "glance",
+     75,
+     "one box for the whole address, ok"
+    ],
+    [
+     117,
+     "Join Windowsill Post",
+     "skim",
+     78,
+     "Monthly, eleven pounds, go"
+    ]
+   ],
+   "finished": true,
+   "answers": {
+    "offer": "two packets of windowsill seeds and a page on how to grow them, by post every month",
+    "price": "£11 a month, postage included",
+    "decided_where": "the bottom of the Questions page: when it arrives, and the Join for £11 a month button",
+    "tipped": "stopping is one tap in any email, no call and no form, and the first letter goes out within two days so I could try just one",
+    "lost": "the price at the very top, £11 for two packets of seed made me hesitate; and the end, where the form said card on the next page but I got told to wait for an email with a payment link",
+    "missing": "nothing big; I would have liked to know if two new plants every month fit on one small windowsill",
+    "annoyed": "it said I pay by card on the next page and then there was no card page, just a link sent by email, so I have to go and find it",
+    "liked": "basil and a little tomato that hangs over the pot, exactly right for my window, and how to stop is written next to the price"
+   }
+  },
+  {
+   "id": "z733",
+   "visitor": "ines",
+   "variant": "story",
+   "round": 2,
+   "device": "phone",
+   "decision": "subscribe",
+   "why": "11 a month is under my limit, and I can stop with one tap from any email",
+   "yes": 1,
+   "through": true,
+   "t": 98.3,
+   "want": 68,
+   "words": 294.6,
+   "screens": 16,
+   "sections": {
+    "Every window is waiting for something green": {
+     "at": 1,
+     "spent": 9.8,
+     "shift": 0
+    },
+    "The biscuit tin": {
+     "at": 12.5,
+     "spent": 8.8,
+     "shift": 8
+    },
+    "Letters up the stairs": {
+     "at": 23,
+     "spent": 1.1,
+     "shift": 2
+    },
+    "What we believe": {
+     "at": 26.1,
+     "spent": 0,
+     "shift": null
+    },
+    "So we kept writing": {
+     "at": 26.1,
+     "spent": 10.3,
+     "shift": 15
+    },
+    "Have a letter of your own": {
+     "at": 38.1,
+     "spent": 13,
+     "shift": 20
+    },
+    "Questions": {
+     "at": 53.6,
+     "spent": 43,
+     "shift": 27
+    },
+    "Join Windowsill Post": {
+     "at": 100.8,
+     "spent": 10.1,
+     "shift": -4
+    },
+    "Almost there": {
+     "at": 167.9,
+     "spent": 0,
+     "shift": null
+    }
+   },
+   "path": [
+    [
+     10.8,
+     "Every window is waiting for something green",
+     "full",
+     0,
+     "pretty window, but what is it? plants? a newsletter?"
+    ],
+    [
+     21.3,
+     "The biscuit tin",
+     "skim",
+     8,
+     "grandma story, skip. seed packets in an envelope, cute. how much?"
+    ],
+    [
+     24.1,
+     "Letters up the stairs",
+     "glance",
+     10,
+     "more story. still no price. where is the price?"
+    ],
+    [
+     36.4,
+     "So we kept writing",
+     "skim",
+     25,
+     "ok, two seeds a month in a letter. sweet. price please"
+    ],
+    [
+     51.1,
+     "Have a letter of your own",
+     "full",
+     45,
+     "11 pounds, ships to Portugal. but how do I cancel? not again"
+    ],
+    [
+     92.1,
+     "Questions",
+     "full",
+     62,
+     "one tap to stop, good. do I need pots and soil though?"
+    ],
+    [
+     98.3,
+     "Questions",
+     "skim",
+     72,
+     "fine, leaves in two days, I can stop it. let's do it"
+    ],
+    [
+     98.3,
+     null,
+     "skim",
+     72,
+     "hope the form is short"
+    ],
+    [
+     110.9,
+     "Join Windowsill Post",
+     "full",
+     74,
+     "short form, good"
+    ],
+    [
+     116.8,
+     "Join Windowsill Post",
+     "glance",
+     74,
+     "typing on the tram"
+    ],
+    [
+     124,
+     "Join Windowsill Post",
+     "glance",
+     74,
+     "one box for the whole address, ok"
+    ],
+    [
+     140.5,
+     "Join Windowsill Post",
+     "full",
+     75,
+     "monthly is fine, card comes next"
+    ],
+    [
+     143,
+     "Join Windowsill Post",
+     "glance",
+     65,
+     "I hit the Join on top and it emptied everything. again, quickly"
+    ],
+    [
+     148.9,
+     "Join Windowsill Post",
+     "glance",
+     65,
+     "typing again"
+    ],
+    [
+     156.2,
+     "Join Windowsill Post",
+     "glance",
+     65,
+     "short version this time"
+    ],
+    [
+     165.4,
+     "Join Windowsill Post",
+     "glance",
+     68,
+     "the big green one this time"
+    ]
+   ],
+   "finished": true,
+   "answers": {
+    "offer": "a letter every month with two kinds of seeds for the windowsill and a page on what to do week by week",
+    "price": "£11 a month, postage included",
+    "decided_where": "the Questions page, at the bottom by the button Join for £11 a month, after reading the answer about stopping",
+    "tipped": "I can stop with one tap from any email, no call and no form, and the price is well under my 20",
+    "lost": "the grandmother story: three sections before I knew what they sell, and the price only at the very bottom",
+    "missing": "I still do not know if I need to buy pots and soil myself, and I saw no real photo of a letter or a grown plant",
+    "annoyed": "I tapped the Join link on top instead of the big button and the form emptied, so I typed it all twice; and it said card on the next page but then it was a link by email",
+    "liked": "the drawing of the window with pots, the seed packets in the envelope, and the short plain answers in Questions"
+   }
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+:root { --paper: #f6f1e4; --card: #fffdf6; --ink: #24332b; --soft: #5c6b61; --leaf: #2f6b4a; --stamp: #c4512d; --line: #d9d0b8; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.55 Georgia, 'Times New Roman', serif; }
+a { color: var(--leaf); }
+.top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; max-width: 1080px; margin: 0 auto; padding: 1rem 1.25rem; }
+.top b { font-size: 1.15rem; letter-spacing: -.01em; }
+.top nav { display: flex; gap: 1.1rem; font-size: 1rem; }
+main { max-width: 1080px; margin: 0 auto; padding: 0 1.25rem 4rem; }
+section { padding: 2.75rem 0; border-top: 1px solid var(--line); }
+section:first-child { border: 0; padding-top: 1.5rem; }
+h1 { font-size: clamp(2.1rem, 6vw, 3.7rem); line-height: 1.06; letter-spacing: -.02em; margin: 0 0 1rem; font-weight: 600; text-wrap: balance; }
+h2 { font-size: clamp(1.5rem, 3.6vw, 2.2rem); line-height: 1.15; margin: 0 0 .9rem; font-weight: 600; text-wrap: balance; }
+h3 { font-size: 1.15rem; margin: 0 0 .25rem; }
+p { max-width: 62ch; margin: 0 0 1rem; }
+.lead { font-size: 1.2rem; color: var(--soft); }
+.two { display: grid; gap: 2rem; align-items: center; }
+.three { display: grid; gap: 1rem; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 1.2rem 1.3rem; }
+.card p:last-child { margin: 0; }
+.btn { display: inline-block; background: var(--leaf); color: #fff; text-decoration: none; padding: .85rem 1.4rem; border-radius: 6px; border: 0; font: inherit; font-weight: 600; cursor: pointer; }
+.price { font-size: 2.4rem; line-height: 1; font-weight: 600; margin: 0 0 .4rem; }
+.price small { font-size: 1.05rem; font-weight: 400; color: var(--soft); }
+ul.plain { list-style: none; padding: 0; margin: 0 0 1.25rem; } ul.plain li { padding: .45rem 0; border-bottom: 1px dashed var(--line); }
+svg.art { width: 100%; height: auto; display: block; border-radius: 6px; }
+form { display: grid; gap: .9rem; max-width: 460px; } label { display: grid; gap: .3rem; font-size: 1rem; } input, select { font: inherit; padding: .7rem .8rem; border: 1px solid #b9b193; border-radius: 6px; background: #fff; width: 100%; }
+footer { max-width: 1080px; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; color: var(--soft); font-size: .95rem; border-top: 1px solid var(--line); }
+@media (min-width: 820px) { .two { grid-template-columns: 1fr 1fr; } .three { grid-template-columns: repeat(3, 1fr); } }

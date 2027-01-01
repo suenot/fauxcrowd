@@ -1,0 +1,20 @@
+{
+  "title": "What you want to find out, as a question",
+  "lang": "en",
+  "address": "https://shop.example",
+  "goal": {
+    "id": "subscribe",
+    "action": "I subscribe: I agree to the price on the site and leave my details now",
+    "want": "pay for the subscription on this site",
+    "reached": [{ "submit": "/api/subscribe" }]
+  },
+  "variants": {
+    "now": { "name": "Current site", "dir": "../site-now" },
+    "new": { "name": "New site", "url": "https://preview-of-the-new-site.example" }
+  },
+  "baseline": "now",
+  "replies": [{ "method": "POST", "path": "/api/subscribe", "json": { "ok": true } }],
+  "allow": [],
+  "repeats": 1,
+  "parallel": 3
+}

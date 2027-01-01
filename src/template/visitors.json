@@ -1,0 +1,23 @@
+[
+  {
+    "id": "first",
+    "name": "First name",
+    "fit": true,
+    "device": "phone",
+    "path": "/",
+    "minutes": 4,
+    "repeats": 2,
+    "who": "Age, place, work. What they already have and have tried. How much money they can spend. What worries them about offers like this one.",
+    "how": "What they were doing when they found the site, what they were told about it, where they are now."
+  },
+  {
+    "id": "wrong-one",
+    "name": "Another name",
+    "fit": false,
+    "device": "desktop",
+    "path": "/",
+    "minutes": 3,
+    "who": "Someone the offer is honestly not for. If they say yes as well, the crowd is too agreeable.",
+    "how": "How they got here."
+  }
+]
