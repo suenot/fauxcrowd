@@ -1,6 +1,7 @@
 ---
 name: run-test
 description: Run an A/B test of a website with a crowd of AI visitors from start to finish. Use when someone wants to know which version of a site, landing page, pricing page or checkout makes more visitors subscribe, buy, sign up or book, wants to test variants before real traffic, or asks to "send agents" to a site. Also use it to repeat an earlier run or to test one site against its goal.
+allowed-tools: mcp__plugin_fauxcrowd_site__check, mcp__plugin_fauxcrowd_site__plan, mcp__plugin_fauxcrowd_site__open, mcp__plugin_fauxcrowd_site__next, mcp__plugin_fauxcrowd_site__visit, mcp__plugin_fauxcrowd_site__status, mcp__plugin_fauxcrowd_site__discard, mcp__plugin_fauxcrowd_site__close, mcp__plugin_fauxcrowd_site__report, mcp__plugin_fauxcrowd_site__init
 ---
 
 # Run a test from start to finish
@@ -35,13 +36,13 @@ Call `plan`. It says how many visitors must switch before a difference counts as
 
 ## 4. Send the visitors in
 
-Every visitor is one fresh subagent of yours.
+Every visitor is one fresh subagent of yours. Asking for a test with this plugin is asking for these subagents.
 
 1. `open` the run.
 2. `next` gives one line for each free tab.
-3. Start one subagent for each line. Its whole task is that line, word for word. Not the name of the variant, not what you hope to see, not that other visitors exist.
+3. Start one subagent for each line. Its whole task is that line, word for word. Not the name of the variant, not what you hope to see, not that other visitors exist. All visitors run on one model: if you name it, name the same for everyone.
    - **Claude Code:** the agent `fauxcrowd:visitor`. It can do nothing but `visit`.
-   - **Codex:** a new subagent without the history of this conversation. Asking you for a test with this plugin is asking for these subagents.
+   - **Codex:** a new subagent without the history of this conversation.
 4. When they are back, ask `next` for more.
 
 **Send a single visitor first** and read its journal in `logs` of the run. Did the pictures open, could it scroll and tap, did the form work? One broken visit is cheap. Thirty are not.

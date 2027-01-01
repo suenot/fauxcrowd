@@ -22,25 +22,32 @@ From the [example](examples/windowsill-post), an invented shop that posts seeds 
 
 So moving blocks around would not have sold more. Answering two questions might. The [full report](examples/windowsill-post/result/report.md) has every visitor, every section of the page and every answer.
 
-## Start
+## Add it to Claude Code or Codex
 
-You need Node.js 20 or newer, and Chrome, Edge or Chromium. Checked on Linux so far; macOS should work the same, on Windows use WSL.
+Fauxcrowd is a plugin. You ask for a test in plain words, and the visitors are played by the agents of the program you already use, on the subscription you already pay for. No API key, no separate command to install.
 
-```bash
-npm install -g github:suenot/fauxcrowd
-fauxcrowd doctor            # finds the browser; with --install it downloads Chromium
-```
-
-### With Claude Code
+**Claude Code**
 
 ```
 /plugin marketplace add suenot/fauxcrowd
 /plugin install fauxcrowd@fauxcrowd
 ```
 
-Then say what you want to know:
+**Codex**
+
+```bash
+codex plugin marketplace add suenot/fauxcrowd
+```
+
+Then open `/plugins` in Codex, install Fauxcrowd and start a new chat.
+
+**Then say what you want to know:**
 
 > Test ./site-old against ./site-new: where do more people leave a request?
+
+It asks for what it lacks, checks that both versions open, says how many visits there will be, sends the visitors in and explains the result. Claude Code asks once whether the skill may run.
+
+You need Node.js 20 or newer, and Chrome, Edge or Chromium. Without a browser the plugin offers to download one. The plugin has been run in Claude Code on macOS, its tests also pass on Linux. The Codex package follows the documented format, but [nobody has run a whole test in Codex yet](https://github.com/suenot/fauxcrowd/issues/4). On Windows use WSL.
 
 | Skill | What it does |
 | --- | --- |
@@ -49,28 +56,29 @@ Then say what you want to know:
 | `cast-visitors` | Invents the visitors, including some whom the offer does not suit |
 | `read-results` | Says what the numbers show and what they do not |
 
-### By hand
+### Try it on the example
 
 ```bash
+git clone https://github.com/suenot/fauxcrowd
+```
+
+> Test the two versions in fauxcrowd/examples/windowsill-post. Send only the first visitor, once to each version, and show me the report.
+
+### From a terminal
+
+The same tools are a command too, for scripts and for other agents. `fauxcrowd send` starts one Claude Code process for each visitor, in an empty folder: the strictest way to keep visitors apart.
+
+```bash
+npm install -g github:suenot/fauxcrowd
+fauxcrowd doctor             # finds the browser; with --install it downloads Chromium
 fauxcrowd init my-test       # fill in test.json and visitors.json
 fauxcrowd check my-test      # does every variant open, what is cut off
 fauxcrowd plan my-test       # who sees what, and how big a difference this crowd can notice
-fauxcrowd send my-test       # one Claude Code process for each visitor
+fauxcrowd send my-test
 fauxcrowd report my-test
 ```
 
-Any other agent that can run a command and look at a picture can play the visitors too: `fauxcrowd open`, then hand out the lines that `fauxcrowd next` prints. Or name its program in [`agent`](docs/config.md).
-
-Try the example first:
-
-```bash
-git clone https://github.com/suenot/fauxcrowd && cd fauxcrowd
-npm install
-npm test
-node cli/fauxcrowd check examples/windowsill-post
-node cli/fauxcrowd plan examples/windowsill-post
-node cli/fauxcrowd send examples/windowsill-post --limit 2
-```
+Any agent that can run a command and look at a picture can play the visitors: `fauxcrowd open`, then hand out the lines that `fauxcrowd next` prints. Or name its program in [`agent`](docs/config.md).
 
 ## Why you can trust the comparison, up to a point
 
@@ -85,7 +93,7 @@ And where trust ends: agents are not buyers, they all think with one model, and 
 
 ## Cost
 
-A visit is one agent looking at 5 to 20 screenshots. In the example a visit took from 15 to 80 seconds. `fauxcrowd send` prints the tokens when it is done. Start with `--limit 1`, and keep to three visitors at once on a laptop.
+A visit is one agent looking at 5 to 20 screenshots, and it counts towards the limits of your plan like any other agent. Ask for a single visitor first. On a laptop keep to three or four at once.
 
 ## Others in this field
 

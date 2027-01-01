@@ -8,7 +8,10 @@ It answers a narrow question: **would these invented visitors act differently on
 
 ## What keeps the comparison fair
 
-- **Blind.** A visitor sees one variant, under the same address as all the others. The brief, the command, the number of the tab and the paths of the pictures do not mention a test, a variant or other visitors. With `fauxcrowd send` each visitor is a process of its own in an empty folder, without the owner's instructions, memory or settings.
+- **Blind.** A visitor sees one variant, under the same address as all the others. The brief, the tool, the number of the tab and the pictures do not mention a test, a variant or other visitors. How strictly a visitor is kept apart depends on who plays it:
+  - **The agent `visitor` in Claude Code** starts with a clean context, without the instructions of the project, and has the one tool `visit`. It can read the name of the plugin in the full name of that tool.
+  - **A subagent in Codex** starts fresh as well, but it has the same tools and skills as the main agent, and their descriptions speak of tests. It is told not to look around, not prevented from it. This is what the Codex documentation says; no run has shown it yet.
+  - **`fauxcrowd send`** makes each visitor a process of its own in an empty folder, without the owner's instructions, memory or settings. This is the strictest way.
 - **The same people on both sides.** Every visitor comes to every variant, each time as a new agent with no memory of the other visit. So variants are compared within one person, and a cast that is a little too kind is too kind to both.
 - **Random order.** Each round of visits is shuffled. The seed is in the plan.
 - **One version.** If the files of a variant change after planning, the browser refuses to open the run.
@@ -23,7 +26,7 @@ Forms, messages, sockets and analytics hits stop inside the browser and get a ma
 
 The unit is the visitor, not the visit. For every visitor the share of "yes" on the baseline is taken from the share on the variant. Then a **sign-flip test**: if the variants were the same, each of these differences could just as well have had the other sign. The probability is the share of all sign combinations that give a gap at least as big. With several variants it is corrected by Holm's method. Below 0.05 the report says "beyond chance".
 
-This is strict on small crowds, on purpose. With two variants at least **6 visitors** must switch the same way and none the other way (2 out of 64 combinations, 0.031). Five are not enough (0.063). `fauxcrowd plan` prints the number before you spend anything.
+This is strict on small crowds, on purpose. With two variants at least **6 visitors** must switch the same way and none the other way (2 out of 64 combinations, 0.031). Five are not enough (0.063). The plan gives the number before you spend anything.
 
 **Repeats** show the noise. The same visitor comes to the same variant again, and the report says how often the decision came out the same. Repeats do not make the crowd bigger: ten visits of one visitor are still one visitor.
 

@@ -1,6 +1,6 @@
 # The two files of a test
 
-A test is a folder with `test.json` and `visitors.json`. `fauxcrowd init <folder>` makes both.
+A test is a folder with `test.json` and `visitors.json`. The tool `init` of the plugin makes both, and so does `fauxcrowd init <folder>` in a terminal.
 
 ## test.json
 
@@ -29,7 +29,7 @@ A test is a folder with `test.json` and `visitors.json`. `fauxcrowd init <folder
 | `reading` | | The numbers of the time model, see [method.md](method.md). `{ "wpm": 184 }` |
 | `devices` | | More devices, or your own `phone` and `desktop`, as Playwright describes them |
 | `maxSteps` | | After this many screens a visitor can only decide and finish. Default 60 |
-| `agent` | | Another agent for `fauxcrowd send`: a list with the program and its arguments. It gets the brief on standard input and must be able to run `visit` and to look at a picture. `{pictures}` and `{model}` are filled in |
+| `agent` | | Another agent for `fauxcrowd send` in a terminal: a list with the program and its arguments. It gets the brief on standard input and must be able to run `visit` and to look at a picture. `{pictures}` and `{model}` are filled in |
 | `browserArgs` | | More arguments for Chromium |
 
 ### A variant
@@ -37,7 +37,7 @@ A test is a folder with `test.json` and `visitors.json`. `fauxcrowd init <folder
 - `dir`: a folder with the built site, relative to the test. `/about` finds `about`, `about.html` or `about/index.html`.
 - `url`: a preview or a live site. Visitors only read from it.
 - `headers`: headers for a closed preview. A value like `"$PREVIEW_KEY"` is taken from the environment, so that the key is not in the file.
-- `load`: loading time in seconds, if you want to set it yourself. For a `url` it is measured by `fauxcrowd check`.
+- `load`: loading time in seconds, if you want to set it yourself. For a `url` it is measured by `check`.
 
 ## visitors.json
 

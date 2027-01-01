@@ -29,7 +29,9 @@ const TOOLS = [
   { name: 'discard', description: 'Throws a broken visit away, so that its tab can be used again. Never because of what the visitor decided.', annotations: { ...writes, destructiveHint: true },
     properties: { run: RUN, tab: S('Number of the tab'), why: S('What broke. It stays in the run') }, required: ['run', 'tab', 'why'], call: (c, a) => c.discard({ _: [full(a.run), String(a.tab), a.why] }) },
   { name: 'close', description: 'Closes the browser.', annotations: { ...writes, idempotentHint: true }, properties: { run: RUN }, required: ['run'], call: (c, a) => c.close({ _: [full(a.run)] }) },
-  { name: 'report', description: 'Counts everything: writes report.md and results.json into the run and shows the beginning.', annotations: { ...writes, idempotentHint: true }, properties: { run: RUN }, required: ['run'], call: (c, a) => c.report({ _: [full(a.run)] }) },
+  { name: 'report', description: 'Counts everything: writes report.md and results.json into the run and shows the beginning.', annotations: { ...writes, idempotentHint: true },
+    properties: { run: RUN, themes: { type: 'object', additionalProperties: { type: 'array', items: { type: 'string' } }, description: 'What visitors said, grouped by you after reading all answers: theme to the tabs that said it. The report counts visits and different visitors behind each' } }, required: ['run'],
+    call: (c, a) => c.report({ _: [full(a.run)], themes: typeof a.themes === 'string' ? JSON.parse(a.themes) : a.themes }) },
   { name: 'visit', description: 'Drives one browser tab: opens the site, scrolls, taps, types, and shows the screen after each action. "hello" tells who you are and how to go on.', annotations: goesOut, _meta: { 'anthropic/alwaysLoad': true },
     properties: {
       tab: S('Number of your tab'), do: S('The action', { enum: ['hello', 'start', 'look', 'scroll', 'tap', 'type', 'pick', 'key', 'back', 'decide', 'finish'] }),

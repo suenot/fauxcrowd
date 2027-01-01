@@ -26,13 +26,13 @@ Where variants do not differ, the reasons are often the most useful part, becaus
 
 ## 3. Group what they said, and let the tool count
 
-Read all the answers. Write down the themes you see and the tabs that belong to each, into `<run>/themes.json`:
+Read all the answers. Call `report` again with `themes`: the themes you see and the tabs that belong to each.
 
 ```json
 { "No word on refunds": ["k101", "b455"], "Price only at the end": ["w365"] }
 ```
 
-Use a tab only if the visitor really said it. Call `report` again: it adds how many visits and how many different visitors stand behind every theme. Eight remarks by one visitor with repeats are one person.
+Use a tab only if the visitor really said it. The report then shows how many visits and how many different visitors stand behind every theme. Eight remarks by one visitor with repeats are one person. (In a terminal, write the same into `<run>/themes.json`.)
 
 ## 4. Say it
 

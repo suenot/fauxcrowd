@@ -81,7 +81,14 @@ export function commandsFor({ say, how, shown, brief, loud = false, cli = false,
       const n = fs.readdirSync(path.join(run, 'discarded')).length + 1; fs.appendFileSync(f, JSON.stringify({ kind: 'discarded', why, at: new Date().toISOString() }) + '\n'); fs.renameSync(f, path.join(run, 'discarded', `${id}-${n}.jsonl`)); fs.rmSync(path.join(run, 'answers', id + '.json'), { force: true });
       if (desk(run)) { const { ask } = await import('./tabs.mjs'); await ask(id, 'forget').catch(() => {}); } say(`${id} is waiting again`);
     },
-    async report(a) { const run = runOf(a._[0], how), { report } = await import('./report.mjs'), r = report(run); say(fs.readFileSync(path.join(run, 'report.md'), 'utf8').split('\n## ').slice(0, 3).join('\n## ')); say(`\nAll of it, ${r.visits} visits: ${shown(path.join(run, 'report.md'))}`); },
+    async report(a) {
+      const run = runOf(a._[0], how), { report } = await import('./report.mjs');
+      if (a.themes) {
+        const known = new Set(loadRun(run).sessions.map(s => s.id)), wrong = Object.entries(a.themes).flatMap(([t, ids]) => Array.isArray(ids) ? ids.filter(id => !known.has(id)) : [t]);
+        if (wrong.length) throw new Problem(`themes: each theme needs a list of tabs of this run. Not one: ${wrong.join(', ')}`);
+        fs.writeFileSync(path.join(run, 'themes.json'), JSON.stringify(a.themes, null, 2) + '\n');
+      }
+      const r = report(run); say(fs.readFileSync(path.join(run, 'report.md'), 'utf8').split('\n## ').slice(0, 3).join('\n## ')); say(`\nAll of it, ${r.visits} visits: ${shown(path.join(run, 'report.md'))}`); },
   };
   return commands;
 }

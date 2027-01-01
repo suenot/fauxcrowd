@@ -58,6 +58,8 @@ test('a whole run through the tools', { skip }, async () => {
     assert.match((await go(one, 'finish', { answers: { offer: 'x' } })).text, /price/); assert.match((await go(one, 'finish', { answers })).text, /closed/);
     await go(two, 'start'); await go(two, 'decide', { decision: 'leave', why: 'no', ...mind }); await go(two, 'finish', { answers: JSON.stringify(answers) });
     assert.match((await s.call('status', { run: dir })).text, /2 done, 0 inside/); const r = await s.call('report', { run: dir }); assert.equal(r.error, false); assert.match(r.text, /2 visits/);
+    const odd = await s.call('report', { run: dir, themes: { 'Too dear': ['zz99'] } }); assert.ok(odd.error); assert.match(odd.text, /zz99/);
+    assert.equal((await s.call('report', { run: dir, themes: { 'Too dear': [two] } })).error, false); assert.match(fs.readFileSync(path.join(dir, 'runs', fs.readdirSync(path.join(dir, 'runs'))[0], 'report.md'), 'utf8'), /Too dear/);
   } finally { await s.stop(); }
   for (let i = 0; i < 50; i++) { try { process.kill(pid, 0); } catch { return; } await new Promise(r => setTimeout(r, 100)); } assert.fail('the browser outlived the server');
 });
