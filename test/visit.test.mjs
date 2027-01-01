@@ -35,7 +35,7 @@ test('a visit from start to finish, and nothing leaves the machine', { skip }, a
     const first = await go('start'); assert.match(first, /Address: shop\.example\//); assert.ok(!first.includes('127.0.0.1')); assert.ok(!/fauxcrowd/i.test(first));
     const land = log().find(e => e.kind === 'land'); assert.equal(land.section, 'One two three');
     assert.ok(land.fresh >= 18 && land.fresh <= 30, `counted ${land.fresh}: three words of the heading and the labels, without hidden and covered ones`);
-    assert.match(await go('tap', 'Go on'), /--read/);
+    assert.match(await go('tap', 'Go on'), /add read/);
     assert.match(await go('tap', 'No such thing', ...R), /cannot see/);
     assert.match(await go('tap', 'Elsewhere', ...R), /Another site opened in a new tab: elsewhere\.example/);
     assert.match(await go('tap', 'Elsewhere tab', ...R), /elsewhere\.example/);

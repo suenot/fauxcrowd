@@ -126,19 +126,19 @@ export async function openDesk(runDir, { quiet = true } = {}) {
     };
     return s;
   }
-  async function handle({ id, cmd, args, stdin }) {
+  async function handle({ id, cmd, args, stdin, via }) {
     const d = sessions.find(x => x.id === id); if (!d) throw bad(L.unknown);
-    if (cmd === 'hello') return lang(test.lang).brief({ id, v: people[d.visitor], goal: g, decisions: g.decisions, phone: !!test.devices[d.device].hasTouch });
+    if (cmd === 'hello') return lang(test.lang).brief({ id, v: people[d.visitor], goal: g, decisions: g.decisions, phone: !!test.devices[d.device].hasTouch, tool: via === 'tool' });
     if (cmd === 'forget') { const s = open.get(id); open.delete(id); await s?.ctx.close().catch(() => {}); return ''; } // after: fauxcrowd discard
     if (!act[cmd]) throw bad(L.commands(['hello', ...Object.keys(act)]));
     const a = { _: [], stdin }; for (let i = 0; i < args.length; i++) { const m = /^--(read|stay|want|note|into)(?:=(.*))?$/s.exec(args[i]); if (m) a[m[1]] = m[2] ?? args[++i]; else a._.push(args[i]); }
     let s = open.get(id);
     if (cmd === 'start') {
-      if (s) throw bad(L.isOpen(id)); if (fs.existsSync(journal(id))) throw bad(L.closed);
+      if (s) throw bad(L.isOpen); if (fs.existsSync(journal(id))) throw bad(L.closed);
       s = enter(id); open.set(id, s); s.busy = true;
       try { return await act.start(s); } catch (e) { open.delete(id); await s.ctx?.close().catch(() => {}); fs.rmSync(journal(id), { force: true }); throw e; } finally { s.busy = false; }
     }
-    if (!s) throw bad(fs.existsSync(journal(id)) ? L.closed : L.notOpen(id)); if (s.busy) throw bad(L.busy);
+    if (!s) throw bad(fs.existsSync(journal(id)) ? L.closed : L.notOpen); if (s.busy) throw bad(L.busy);
     if (s.n >= test.maxSteps && !['decide', 'finish'].includes(cmd)) throw bad(L.steps);
     s.busy = true; try { return await act[cmd](s, a); } finally { s.busy = false; }
   }
